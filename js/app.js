@@ -386,20 +386,6 @@
     const svcHref = urlForPage('servicios') || '#/servicios';
 
     grid.innerHTML = '';
-    C.services.forEach((svc, i) => {
-      const card = document.createElement('a');
-      card.className = 'aa-svc-card aa-svc-card-textonly';
-      card.href = svcHref;
-      card.setAttribute('data-go', 'servicios');
-      card.setAttribute('data-reveal', '');
-      const body = document.createElement('div');
-      body.className = 'aa-svc-body';
-      body.innerHTML = '<span class="aa-svc-n">0' + (i + 1) + '</span><h3></h3><p></p>';
-      body.querySelector('h3').textContent = svc.title;
-      body.querySelector('p').textContent = svc.short;
-      card.appendChild(body);
-      grid.appendChild(card);
-    });
 
     const proc = document.getElementById('aa-process-grid');
     proc.innerHTML = '';

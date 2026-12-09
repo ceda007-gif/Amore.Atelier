@@ -88,7 +88,7 @@ window.AA_DEFAULTS = {
   es: {
     heroLoc: 'Los Cabos, B.C.S.', heroTitleA: 'El arte impreso', heroTitleB: "del 'Sí, acepto'",
     heroSub: 'Letreros de bienvenida, seating charts y papelería de mesa pintados y armados a mano en nuestro taller de Los Cabos — piezas hechas para bodas de destino que no se sienten genéricas.',
-    manifesto: 'Cada boda tiene una voz. Nuestro trabajo es imprimirla a mano — en el papel, en la tinta y en cada detalle que reciben tus invitados.',
+    manifesto: 'Del concepto a la creación. Exploramos formas, texturas y materiales para transformar ideas en piezas que se convierten en parte de recuerdos inolvidables.',
     servEyebrow: 'Lo que creamos', servTitle: 'Nuestros servicios', procEyebrow: 'Cómo trabajamos', procTitle: 'Un proceso sin prisas',
     closingEyebrow: 'Tu celebración', closingTitle: '¿Listos para diseñar las piezas de tu boda?',
     closingText: 'Cuéntanos tu fecha, tu venue y lo que imaginas. Respondemos personalmente.',
@@ -102,7 +102,7 @@ window.AA_DEFAULTS = {
     aboutBody3: 'Para nosotros es esencial que cada pareja se sienta escuchada, acompañada y segura de que su visión será cuidadosamente traducida en el día de su boda, con atención y cariño.',
     aboutHeading2: 'El equipo detrás',
     aboutFoundersLead: 'Detrás de este proyecto están', aboutFoundersNames: 'Dariana & Aldo', aboutFoundersRest: ', quienes trabajan mano a mano para crear propuestas visuales donde cada detalle refleja profesionalismo, sensibilidad y cariño genuino.',
-    svcPageTitle: 'Todo lo impreso de tu boda', svcPageIntro: 'Diseño a medida, papeles seleccionados y acabados cuidados. Cada pieza se coordina para que tu evento se sienta de una sola pieza.', svcCtaTitle: '¿Empezamos tu papelería?',
+    svcPageTitle: 'GALERÍA DE SERVICIOS', svcPageIntro: 'Una colección de ideas hechas realidad.', svcCtaTitle: '¿Empezamos tu papelería?',
     portTitle: 'Bodas que hemos vestido',
     contactTitle: 'Hablemos de tu boda', contactIntro: 'Cuéntanos tu fecha y lo que imaginas. Respondemos personalmente, sin plantillas.',
     estudioVal: 'Los Cabos, B.C.S.', coberturaVal: 'Los Cabos y La Paz', formTitle: 'Solicita tu cotización',
@@ -122,7 +122,7 @@ window.AA_DEFAULTS = {
   en: {
     heroLoc: 'Los Cabos, B.C.S.', heroTitleA: 'The printed art', heroTitleB: "of the 'I do'",
     heroSub: 'Hand-crafted welcome signs, seating charts and day-of stationery — bespoke pieces made in our Los Cabos studio for destination weddings that don’t feel off-the-shelf.',
-    manifesto: 'Every wedding has a voice. Our job is to print it by hand — on the paper, in the ink, and in every detail your guests receive.',
+    manifesto: 'From concept to creation. We explore shapes, textures, and materials to transform ideas into pieces that become part of unforgettable memories.',
     servEyebrow: 'What we create', servTitle: 'Our services', procEyebrow: 'How we work', procTitle: 'An unhurried process',
     closingEyebrow: 'Your celebration', closingTitle: 'Ready to design your wedding pieces?',
     closingText: 'Tell us your date, venue, and what you envision. We reply personally.',
@@ -136,7 +136,7 @@ window.AA_DEFAULTS = {
     aboutBody3: 'For us, it is essential that our couples feel heard, guided and confident that their vision will be carefully translated into their wedding day with attention and care.',
     aboutHeading2: 'About Us',
     aboutFoundersLead: 'Behind this project are', aboutFoundersNames: 'Dariana & Aldo', aboutFoundersRest: ', who work hand in hand to create visual proposals where every detail reflects professionalism, sensitivity and heartfelt care.',
-    svcPageTitle: 'Everything printed for your wedding', svcPageIntro: 'Bespoke design, carefully selected papers and refined finishes. Every piece is coordinated so your event feels of one piece.', svcCtaTitle: 'Shall we begin your stationery?',
+    svcPageTitle: 'SERVICES GALLERY', svcPageIntro: 'A collection of ideas brought to life.', svcCtaTitle: 'Shall we begin your stationery?',
     portTitle: 'Weddings we have dressed',
     contactTitle: "Let's talk about your wedding", contactIntro: 'Tell us your date and what you imagine. We reply personally, no templates.',
     estudioVal: 'Los Cabos, B.C.S.', coberturaVal: 'Los Cabos and La Paz', formTitle: 'Request your quote',
@@ -302,6 +302,14 @@ window.AA_SERVICE_CATALOGS = [
     es: { title: 'Menús', sub: 'Menus' },
     en: { title: 'Menus', sub: 'Menús' },
     items: ['p03', 'p07', 'p10', 'p12']
+  },
+  {
+    id: 'mb',
+    code: 'MB',
+    cover: 'assets/services/mb.jpg',
+    es: { title: 'Menu Bar', sub: 'Menú de barra' },
+    en: { title: 'Menu Bar', sub: 'Bar Menus' },
+    items: ['p08']
   },
   {
     id: 'pc',
