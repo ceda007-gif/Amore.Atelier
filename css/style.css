@@ -920,3 +920,23 @@ body{font-weight:300;letter-spacing:.005em}
 @media(max-width:600px){
   .aa-svc-covers,.aa-svc-catalog-grid{grid-template-columns:1fr}
 }
+
+
+/* ============================================================
+   VENTANA FLOTANTE PERSISTENTE ("Hablemos sobre tu gran día")
+   ============================================================ */
+.aa-floating-cta{
+  position:fixed;right:clamp(14px,3vw,28px);bottom:clamp(14px,3vw,28px);z-index:120;
+  display:inline-flex;align-items:center;gap:10px;text-decoration:none;
+  background:var(--burg);color:var(--bg);border:1px solid var(--gold);
+  padding:13px 20px;font-family:'Jost',system-ui,sans-serif;
+  font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;
+  box-shadow:0 12px 32px -10px rgba(37,3,8,.55);
+  transition:background .3s var(--ease),color .3s var(--ease),transform .3s var(--ease);
+}
+.aa-floating-cta:hover,.aa-floating-cta:focus-visible{
+  background:var(--gold);color:var(--burg);transform:translateY(-2px);
+}
+@media(max-width:600px){
+  .aa-floating-cta{padding:11px 15px;font-size:11px;letter-spacing:.08em;max-width:calc(100vw - 28px)}
+}

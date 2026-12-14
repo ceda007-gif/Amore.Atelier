@@ -5,7 +5,7 @@ window.AA_I18N = {
   es: {
     navInicio: 'Inicio', navNosotros: 'Nosotros', navServicios: 'Servicios', navPortafolio: 'Portafolio', navContacto: 'Contacto',
     cotizar: 'Cotizar', heroCta1: 'Solicitar cotización', heroCta2: 'Ver portafolio', verTodo: 'Ver todo →',
-    ctaWhatsapp: 'Escríbenos por WhatsApp', ebNosotros: 'Nosotros', ebServicios: 'Servicios', ebPortafolio: 'Portafolio', ebContacto: 'Contacto',
+    ctaWhatsapp: 'Escríbenos por WhatsApp', floatingCta: 'Hablemos sobre tu gran día', ebNosotros: 'Nosotros', ebServicios: 'Servicios', ebPortafolio: 'Portafolio', ebContacto: 'Contacto',
     waLabel: 'WhatsApp', fNombre: 'Nombre', fNombrePh: 'Tu nombre', fFecha: 'Fecha de la boda', fFechaPh: 'Ej. 14 de febrero, 2027',
     fVenue: 'Venue o zona del evento (opcional)', fVenuePh: 'Ej. Hotel, jardín o ciudad',
     fServicio: 'Servicio de interés', fMensaje: 'Mensaje', fMensajePh: 'Cuéntanos tu idea…', fEnviar: 'Enviar por WhatsApp',
@@ -45,7 +45,7 @@ window.AA_I18N = {
   en: {
     navInicio: 'Home', navNosotros: 'About', navServicios: 'Services', navPortafolio: 'Portfolio', navContacto: 'Contact',
     cotizar: 'Get a quote', heroCta1: 'Request a quote', heroCta2: 'View portfolio', verTodo: 'View all →',
-    ctaWhatsapp: 'Message us on WhatsApp', ebNosotros: 'About us', ebServicios: 'Services', ebPortafolio: 'Portfolio', ebContacto: 'Contact',
+    ctaWhatsapp: 'Message us on WhatsApp', floatingCta: "Let's talk about your big day", ebNosotros: 'About us', ebServicios: 'Services', ebPortafolio: 'Portfolio', ebContacto: 'Contact',
     waLabel: 'WhatsApp', fNombre: 'Name', fNombrePh: 'Your name', fFecha: 'Wedding date', fFechaPh: 'e.g. February 14, 2027',
     fVenue: 'Event venue or area (optional)', fVenuePh: 'e.g. Hotel, venue or city',
     fServicio: 'Service of interest', fMensaje: 'Message', fMensajePh: 'Tell us your idea…', fEnviar: 'Send via WhatsApp',
@@ -282,7 +282,7 @@ window.AA_SERVICE_CATALOGS = [
   {
     id: 'ws',
     code: 'WS',
-    cover: 'assets/services/ws.jpg',
+    cover: 'assets/services/ws.jpg?v=20261214',
     es: { title: 'Letreros de bienvenida', sub: 'Welcome Sign' },
     en: { title: 'Welcome Signs', sub: 'Letreros de bienvenida' },
     items: ['p01', 'p05']
@@ -290,7 +290,7 @@ window.AA_SERVICE_CATALOGS = [
   {
     id: 'sc',
     code: 'SC',
-    cover: 'assets/services/sc.jpg',
+    cover: 'assets/services/sc.jpg?v=20261214',
     es: { title: 'Asignación de asientos', sub: 'Seating Chart' },
     en: { title: 'Seating Charts', sub: 'Asignación de asientos' },
     items: ['p02', 'p06', 'p09']
@@ -298,7 +298,7 @@ window.AA_SERVICE_CATALOGS = [
   {
     id: 'm',
     code: 'M',
-    cover: 'assets/services/m.jpg',
+    cover: 'assets/services/m.jpg?v=20261214',
     es: { title: 'Menús', sub: 'Menus' },
     en: { title: 'Menus', sub: 'Menús' },
     items: ['p03', 'p07', 'p10', 'p12']
@@ -306,7 +306,7 @@ window.AA_SERVICE_CATALOGS = [
   {
     id: 'mb',
     code: 'MB',
-    cover: 'assets/services/mb.jpg',
+    cover: 'assets/services/mb.jpg?v=20261214',
     es: { title: 'Menu Bar', sub: 'Menú de barra' },
     en: { title: 'Menu Bar', sub: 'Bar Menus' },
     items: ['p08']
@@ -314,7 +314,7 @@ window.AA_SERVICE_CATALOGS = [
   {
     id: 'pc',
     code: 'PC',
-    cover: 'assets/services/pc.jpg',
+    cover: 'assets/services/pc.jpg?v=20261214',
     es: { title: 'Tarjetas de nombres', sub: 'Place Cards' },
     en: { title: 'Place Cards', sub: 'Tarjetas de nombres' },
     items: ['p09', 'p06', 'p10']
@@ -322,7 +322,7 @@ window.AA_SERVICE_CATALOGS = [
   {
     id: 'wf',
     code: 'WF',
-    cover: 'assets/services/wf.jpg',
+    cover: 'assets/services/wf.jpg?v=20261214',
     es: { title: 'Recuerdos de boda', sub: 'Wedding Favors' },
     en: { title: 'Wedding Favors', sub: 'Recuerdos de boda' },
     items: []
@@ -330,7 +330,7 @@ window.AA_SERVICE_CATALOGS = [
   {
     id: 'we',
     code: 'WE',
-    cover: 'assets/services/we.jpg',
+    cover: 'assets/services/we.jpg?v=20261214',
     es: { title: 'Esenciales de boda', sub: 'Wedding Essentials' },
     en: { title: 'Wedding Essentials', sub: 'Esenciales de boda' },
     items: ['p04', 'p08', 'p11']
