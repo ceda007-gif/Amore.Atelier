@@ -5,7 +5,7 @@ window.AA_I18N = {
   es: {
     navInicio: 'Inicio', navNosotros: 'Nosotros', navServicios: 'Servicios', navPortafolio: 'Portafolio', navContacto: 'Contacto',
     cotizar: 'Cotizar', heroCta1: 'Solicitar cotización', heroCta2: 'Ver portafolio', verTodo: 'Ver todo →',
-    ctaWhatsapp: 'Escríbenos por WhatsApp', floatingCta: 'Hablemos sobre tu gran día', ebNosotros: 'Nosotros', ebServicios: 'Servicios', ebPortafolio: 'Portafolio', ebContacto: 'Contacto',
+    ctaWhatsapp: 'Escríbenos por WhatsApp', floatingCta: 'Hablemos sobre tu gran día', floatingSub: 'Te respondemos pronto', floatingMsg: 'Hola, hablemos de tu gran día. Escríbenos tu fecha más el venue por WhatsApp. ♥', floatingWa: 'Chat por WhatsApp', floatingEmail: 'Enviar por correo', floatingEmailSubj: 'Cotización — Amore Atelier', floatingInquiryMsg: 'Hola, Amore Atelier. 🤍\n\nMe gustaría solicitar información para mi evento.\n\nFecha:\nVenue / Hotel:\nTipo de evento:\n\n¡Muchas gracias! Quedo pendiente.', ebNosotros: 'Nosotros', ebServicios: 'Servicios', ebPortafolio: 'Portafolio', ebContacto: 'Contacto',
     waLabel: 'WhatsApp', fNombre: 'Nombre', fNombrePh: 'Tu nombre', fFecha: 'Fecha de la boda', fFechaPh: 'Ej. 14 de febrero, 2027',
     fVenue: 'Venue o zona del evento (opcional)', fVenuePh: 'Ej. Hotel, jardín o ciudad',
     fServicio: 'Servicio de interés', fMensaje: 'Mensaje', fMensajePh: 'Cuéntanos tu idea…', fEnviar: 'Enviar por WhatsApp',
@@ -45,7 +45,7 @@ window.AA_I18N = {
   en: {
     navInicio: 'Home', navNosotros: 'About', navServicios: 'Services', navPortafolio: 'Portfolio', navContacto: 'Contact',
     cotizar: 'Get a quote', heroCta1: 'Request a quote', heroCta2: 'View portfolio', verTodo: 'View all →',
-    ctaWhatsapp: 'Message us on WhatsApp', floatingCta: "Let's talk about your big day", ebNosotros: 'About us', ebServicios: 'Services', ebPortafolio: 'Portfolio', ebContacto: 'Contact',
+    ctaWhatsapp: 'Message us on WhatsApp', floatingCta: "Let's talk about your big day", floatingSub: 'We reply shortly', floatingMsg: "Hi, let's talk about your big day. Send us your date and venue on WhatsApp. ♥", floatingWa: 'Chat on WhatsApp', floatingEmail: 'Send an email', floatingEmailSubj: 'Inquiry — Amore Atelier', floatingInquiryMsg: 'Hello, Amore Atelier. 🤍\n\nI would like to request information for my event.\n\nDate:\nVenue / Hotel:\nEvent type:\n\nThank you very much! Looking forward to hearing from you.', ebNosotros: 'About us', ebServicios: 'Services', ebPortafolio: 'Portfolio', ebContacto: 'Contact',
     waLabel: 'WhatsApp', fNombre: 'Name', fNombrePh: 'Your name', fFecha: 'Wedding date', fFechaPh: 'e.g. February 14, 2027',
     fVenue: 'Event venue or area (optional)', fVenuePh: 'e.g. Hotel, venue or city',
     fServicio: 'Service of interest', fMensaje: 'Message', fMensajePh: 'Tell us your idea…', fEnviar: 'Send via WhatsApp',

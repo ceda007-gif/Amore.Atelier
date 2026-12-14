@@ -551,19 +551,82 @@
   }
 
   function ensureFloatingCta() {
-    let el = document.getElementById('aa-floating-cta');
-    if (!el) {
-      el = document.createElement('a');
-      el.id = 'aa-floating-cta';
-      el.className = 'aa-floating-cta';
-      el.target = '_blank';
-      el.rel = 'noopener';
-      el.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg><span></span>';
-      document.body.appendChild(el);
+    const swanSvg = '<svg class="aa-swan-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">'
+      + '<path d="M40 16c0-4-3-7-6.8-7-3.3 0-5.7 2.4-5.7 5.6 0 3.7 3.4 5.9 5.5 10.6 1.8 4 .9 8.7-2.2 12.2-2.7 3-7.5 3.6-12.5 2.4-3-.7-5.8-2.3-7.5-4.3-.4 4.9 2.3 9.7 7.1 12.5 5.4 3.2 13.7 3.7 20.6 1.7 8.4-2.5 13.9-8.5 14.5-15.4.5-5.6-2.8-10.2-8.2-11.2-2.7-.5-4.8-2.7-4.8-7.1z" fill="currentColor"/>'
+      + '<path d="M27.5 14.6l-3.2 1.1 2.7 1.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>'
+      + '<path d="M31.5 24.5c2.2-1.2 4.8-1.2 6.8 0M34.9 24.5l-2.6 4.5M34.9 24.5l2.6 4.5" stroke="var(--aa-ribbon, #730121)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>'
+      + '</svg>';
+
+    let wrap = document.getElementById('aa-floating-wrap');
+    if (!wrap) {
+      wrap = document.createElement('div');
+      wrap.id = 'aa-floating-wrap';
+      wrap.className = 'aa-floating-wrap';
+      wrap.innerHTML =
+        '<div id="aa-floating-card" class="aa-floating-card" role="dialog" aria-modal="false" aria-labelledby="aa-fc-title" hidden>'
+        + '<div class="aa-fc-head">'
+        +   '<div class="aa-fc-avatar">' + swanSvg + '</div>'
+        +   '<div class="aa-fc-meta">'
+        +     '<div id="aa-fc-title" class="aa-fc-title">Amore Atelier</div>'
+        +     '<div class="aa-fc-sub"></div>'
+        +   '</div>'
+        +   '<button type="button" class="aa-fc-close" aria-label="Cerrar">&times;</button>'
+        + '</div>'
+        + '<div class="aa-fc-body">'
+        +   '<div class="aa-fc-bubble"></div>'
+        +   '<a class="aa-fc-btn aa-fc-btn--wa" target="_blank" rel="noopener">'
+        +     '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path><path d="M9.5 9.2c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4 0 .6l-.5.6c-.1.1-.1.3 0 .5.4.8 1.1 1.5 1.9 1.9.2.1.4.1.5 0l.6-.5c.2-.1.4-.1.6 0l1.7.7c.3.1.4.3.4.5v.5c0 .3 0 .5-.4.7-.6.3-1.4.4-2.2.2-1.8-.5-3.6-2.3-4.1-4.1-.2-.8-.1-1.6.2-2.2z"></path></svg>'
+        +     '<span></span>'
+        +   '</a>'
+        +   '<a class="aa-fc-btn aa-fc-btn--mail">'
+        +     '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><polyline points="3 7 12 13 21 7"></polyline></svg>'
+        +     '<span></span>'
+        +   '</a>'
+        + '</div>'
+        + '</div>'
+        + '<button type="button" id="aa-floating-cta" class="aa-floating-cta" aria-expanded="false" aria-controls="aa-floating-card">'
+        + swanSvg
+        + '</button>';
+      document.body.appendChild(wrap);
+
+      const btn = document.getElementById('aa-floating-cta');
+      const card = document.getElementById('aa-floating-card');
+      const closeBtn = wrap.querySelector('.aa-fc-close');
+      const setOpen = (open) => {
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        if (open) {
+          card.hidden = false;
+          requestAnimationFrame(() => card.classList.add('is-open'));
+        } else {
+          card.classList.remove('is-open');
+          setTimeout(() => { if (!card.classList.contains('is-open')) card.hidden = true; }, 220);
+        }
+      };
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        setOpen(card.hidden || !card.classList.contains('is-open'));
+      });
+      closeBtn.addEventListener('click', () => setOpen(false));
+      document.addEventListener('click', (e) => {
+        if (!wrap.contains(e.target) && !card.hidden) setOpen(false);
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !card.hidden) setOpen(false);
+      });
     }
     const T = t();
-    el.querySelector('span').textContent = T.floatingCta;
-    el.href = waHref(T.waPrefill);
+    const btn = document.getElementById('aa-floating-cta');
+    btn.setAttribute('aria-label', T.floatingCta);
+    btn.setAttribute('title', T.floatingCta);
+    wrap.querySelector('.aa-fc-close').setAttribute('aria-label', window.AA_SITE_LANG === 'en' ? 'Close' : 'Cerrar');
+    wrap.querySelector('.aa-fc-sub').textContent = T.floatingSub;
+    wrap.querySelector('.aa-fc-bubble').textContent = T.floatingMsg;
+    const waBtn = wrap.querySelector('.aa-fc-btn--wa');
+    waBtn.querySelector('span').textContent = T.floatingWa;
+    waBtn.href = waHref(T.floatingInquiryMsg || T.waPrefill);
+    const mailBtn = wrap.querySelector('.aa-fc-btn--mail');
+    mailBtn.querySelector('span').textContent = T.floatingEmail;
+    mailBtn.href = 'mailto:ventas@amoreatelierdesign.com?subject=' + encodeURIComponent(T.floatingEmailSubj || 'Amore Atelier') + '&body=' + encodeURIComponent(T.floatingInquiryMsg || '');
   }
 
   function renderAll() {
