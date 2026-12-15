@@ -39,7 +39,9 @@
 {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
+  "@id": "https://amoreatelierdesign.com/#studio",
   "name": "Amore Atelier",
+  "email": "ventas@amoreatelierdesign.com",
   "description": "Estudio de papelería y señalética de bodas a medida en Los Cabos: letreros de bienvenida, seating charts, papelería de mesa y señalética de evento, con entrega e instalación en el venue.",
   "url": "https://amoreatelierdesign.com/",
   "image": "https://amoreatelierdesign.com/assets/hero-poster.jpg",
@@ -65,10 +67,13 @@
   "geo": { "@type": "GeoCoordinates", "latitude": 22.8905, "longitude": -109.9167 },
   "sameAs": ["https://www.instagram.com/amoreatelier.design"],
   "makesOffer": [
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Letreros de bienvenida para bodas" } },
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Seating charts para bodas" } },
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Papelería de mesa para bodas" } },
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Señalética de evento para bodas" } }
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Letreros de bienvenida (Welcome Signs)" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Asignación de asientos (Seating Charts)" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Menús de boda" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Menús de barra (Menu Bar)" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tarjetas de nombres (Place Cards)" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Recuerdos de boda (Wedding Favors)" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Esenciales de boda (Wedding Essentials)" } }
   ]
 }
 </script>
@@ -79,28 +84,35 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "¿Con cuánta anticipación debo pedir los letreros y la papelería de mi boda en Los Cabos?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Los tiempos de diseño y producción dependen de las piezas, cantidades y características de cada proyecto. Recomendamos contactarnos con anticipación. Los pedidos urgentes se evalúan según disponibilidad." }
+      "name": "¿Qué categorías de papelería y señalética ofrece Amore Atelier?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ofrecemos siete líneas personalizadas: Letreros de bienvenida (Welcome Signs), Asignación de asientos (Seating Charts), Menús, Menús de barra (Menu Bar), Tarjetas de nombres (Place Cards), Recuerdos de boda (Wedding Favors) y Esenciales de boda (Wedding Essentials)."
+      }
     },
     {
       "@type": "Question",
-      "name": "¿Incluyen entrega e instalación en el hotel o venue de Los Cabos?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Sí. Entregamos e instalamos personalmente tus letreros de bienvenida, seating charts y señalética en hoteles, villas y venues de Los Cabos (Cabo San Lucas y San José del Cabo) y La Paz." }
+      "name": "¿Qué materiales utilizan para letreros de bienvenida, seating charts y menús?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Trabajamos acrílico, espejo, madera, lino, piedra natural, tableros con textura y papel artesanal, combinados con tipografía caligráfica y acabados a medida."
+      }
     },
     {
       "@type": "Question",
-      "name": "¿En qué materiales trabajan los letreros de bienvenida y seating charts?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Trabajamos gran formato en acrílico, espejo, madera, tela/lino y papel artesanal, además de papelería de mesa (menús, minutas y place cards) en papeles seleccionados con tipografía caligráfica y acabados a medida." }
+      "name": "¿Entregan mockups o propuestas visuales antes de producir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Preparamos mockups y propuestas visuales digitales para tu aprobación antes de pasar a producción, y realizamos pedidos urgentes sujetos a disponibilidad."
+      }
     },
     {
       "@type": "Question",
-      "name": "¿Trabajan con wedding planners para bodas destino?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Sí. Colaboramos directamente con wedding planners en Los Cabos y La Paz con mockups digitales para aprobación previa, tiempos de producción claros y montaje coordinado en sitio el día del evento." }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Cómo solicito una cotización?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Puedes escribirnos directo por WhatsApp al +52 624 355 2989 con la fecha de tu boda, tu venue y las piezas que necesitas. Respondemos personalmente con una propuesta a medida." }
+      "name": "¿Realizan entrega e instalación en el venue de la boda?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Entregamos e instalamos personalmente nuestras piezas en hoteles, villas y venues de Los Cabos (Cabo San Lucas y San José del Cabo) y La Paz, Baja California Sur."
+      }
     }
   ]
 }
@@ -327,40 +339,15 @@
       <p data-t="svcPageIntro">Una colección de ideas hechas realidad.</p>
     </div>
     <div class="aa-svc-rows" id="aa-svc-rows">
-      <div class="aa-svc-row">
-        <div>
-          <span class="aa-svc-row-n">01</span>
-          <h2>Letreros de bienvenida</h2>
-          <p>Grandes formatos en acrílico, espejo, madera o papel, trabajados con tipografía caligráfica y acabados a medida en nuestro taller. El primer vistazo que anuncia el tono de tu celebración desde la entrada del venue.</p>
-          <ul class="aa-tag-list"><li>Acrílico</li><li>Espejo</li><li>Tipografía caligráfica</li><li>Gran formato</li></ul>
-        </div>
-      </div>
-      <div class="aa-svc-row">
-        <div>
-          <span class="aa-svc-row-n">02</span>
-          <h2>Seating charts</h2>
-          <p>Planos de mesa claros y bellos: por mesa, alfabético o por familia, con instalación resuelta el día del evento para que no sea un pendiente tuyo.</p>
-          <ul class="aa-tag-list"><li>Por mesa</li><li>Alfabético</li><li>Impreso</li><li>Montaje</li></ul>
-        </div>
-      </div>
-      <div class="aa-svc-row">
-        <div>
-          <span class="aa-svc-row-n">03</span>
-          <h2>Papelería de mesa</h2>
-          <p>Menús, minutas, place cards, números de mesa y libros de votos: tu day-of stationery coordinada en un mismo lenguaje visual, lista para tu venue.</p>
-          <ul class="aa-tag-list"><li>Menús</li><li>Minutas</li><li>Place cards</li><li>Números</li></ul>
-        </div>
-      </div>
-      <div class="aa-svc-row">
-        <div>
-          <span class="aa-svc-row-n">04</span>
-          <h2>Señalética del evento</h2>
-          <p>Ceremonia, cóctel, cena y fiesta: señales, letreros direccionales y detalles instalados en sitio para que todo fluya sin una sola duda.</p>
-          <ul class="aa-tag-list"><li>Direccionales</li><li>Programa</li><li>Bar</li><li>Detalles</li></ul>
-        </div>
-      </div>
+      <div class="aa-svc-row"><div><span class="aa-svc-row-n">01</span><h2>Letreros de bienvenida (Welcome Sign)</h2><p>Letreros de gran formato en acrílico, espejo, madera, lino y papel artesanal con tipografía caligráfica y montaje en tu venue.</p></div></div>
+      <div class="aa-svc-row"><div><span class="aa-svc-row-n">02</span><h2>Asignación de asientos (Seating Chart)</h2><p>Seating charts personalizados en arco, tríptico, acrílico, espejo o formatos temáticos con entrega e instalación el día del evento.</p></div></div>
+      <div class="aa-svc-row"><div><span class="aa-svc-row-n">03</span><h2>Menús (Menus)</h2><p>Menús de boda en papeles seleccionados, siluetas a medida, lazos de organza y acabados coordinados con tu mesa.</p></div></div>
+      <div class="aa-svc-row"><div><span class="aa-svc-row-n">04</span><h2>Menu Bar (Menú de barra)</h2><p>Menús de barra y cócteles insignia ilustrados en acrílico, lino, marcos dorados o piedra natural.</p></div></div>
+      <div class="aa-svc-row"><div><span class="aa-svc-row-n">05</span><h2>Tarjetas de nombres (Place Cards)</h2><p>Place cards y números de mesa personalizados para guiar a cada invitado en su lugar.</p></div></div>
+      <div class="aa-svc-row"><div><span class="aa-svc-row-n">06</span><h2>Recuerdos de boda (Wedding Favors)</h2><p>Recuerdos personalizados, azulejos pintados, tarjetas QR para fotos y estaciones de libro de firmas.</p></div></div>
+      <div class="aa-svc-row"><div><span class="aa-svc-row-n">07</span><h2>Esenciales de boda (Wedding Essentials)</h2><p>Libros de votos, programas de ceremonia, señalética direccional y detalles coordinados para el día del evento.</p></div></div>
     </div>
-    <div class="aa-svc-cta-wrap">
+<div class="aa-svc-cta-wrap">
       <div class="aa-cta-band">
         <h2 data-t="svcCtaTitle">¿Empezamos tu papelería?</h2>
         <a class="aa-btn-solid-lg" id="aa-svc-cta" target="_blank" rel="noopener" data-t="ctaWhatsapp">Escríbenos por WhatsApp</a>

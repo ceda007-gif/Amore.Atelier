@@ -281,8 +281,8 @@ window.AA_PORTFOLIO = [
     cat: 'letreros',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Letrero de bienvenida 01', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (01)' },
-    en: { title: 'Welcome sign 01', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (01)' }
+    es: { title: 'Letrero en lino suspendido entre velas de noche', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida en lino blanco colgado de un árbol entre velas por la noche' },
+    en: { title: 'Linen welcome sign suspended among evening candles', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'White linen wedding welcome sign suspended from a tree surrounded by evening candles' }
   },
   {
     id: 'p14',
@@ -290,8 +290,8 @@ window.AA_PORTFOLIO = [
     cat: 'letreros',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Letrero de bienvenida 02', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (02)' },
-    en: { title: 'Welcome sign 02', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (02)' }
+    es: { title: 'Letrero en lino blanco bajo árbol con velas', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida en lino blanco con drapeado y velas bajo un árbol' },
+    en: { title: 'White linen welcome sign under tree with candles', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'White linen wedding welcome sign with sheer draping and pillar candles under a tree' }
   },
   {
     id: 'p15',
@@ -299,8 +299,8 @@ window.AA_PORTFOLIO = [
     cat: 'letreros',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Letrero de bienvenida 03', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (03)' },
-    en: { title: 'Welcome sign 03', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (03)' }
+    es: { title: 'Letrero textura piedra con drapeado marfil', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida rectangular con acabado tipo piedra y drapeado marfil con flores' },
+    en: { title: 'Stone-textured welcome sign with ivory draping', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Rectangular stone-textured wedding welcome sign with ivory draping and white florals' }
   },
   {
     id: 'p16',
@@ -308,8 +308,8 @@ window.AA_PORTFOLIO = [
     cat: 'letreros',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Letrero de bienvenida 04', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (04)' },
-    en: { title: 'Welcome sign 04', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (04)' }
+    es: { title: 'Letrero en lino con encaje en estructura dorada', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida en lino blanco con borde de encaje sobre estructura metálica dorada' },
+    en: { title: 'Lace-trimmed linen welcome sign on gold stand', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Lace-trimmed white linen wedding welcome sign hanging on a gold metal stand' }
   },
   {
     id: 'p17',
@@ -317,8 +317,8 @@ window.AA_PORTFOLIO = [
     cat: 'letreros',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Letrero de bienvenida 05', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (05)' },
-    en: { title: 'Welcome sign 05', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (05)' }
+    es: { title: 'Letrero en lino sobre caballete de madera', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida en lino blanco montado en caballete de madera' },
+    en: { title: 'Linen welcome sign on wooden easel', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'White linen wedding welcome sign displayed on a wooden easel' }
   },
   {
     id: 'p18',
@@ -326,8 +326,8 @@ window.AA_PORTFOLIO = [
     cat: 'letreros',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Letrero de bienvenida 06', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (06)' },
-    en: { title: 'Welcome sign 06', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (06)' }
+    es: { title: 'Letrero vertical marfil con óvalo en relieve', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida vertical en tono marfil con marco ovalado y flores' },
+    en: { title: 'Tall ivory welcome sign with oval cutout', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Tall ivory wedding welcome sign featuring an oval frame and floral accents' }
   },
   {
     id: 'p19',
@@ -335,8 +335,8 @@ window.AA_PORTFOLIO = [
     cat: 'letreros',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Letrero de bienvenida 07', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (07)' },
-    en: { title: 'Welcome sign 07', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (07)' }
+    es: { title: 'Letrero colgante marfil en estructura dorada', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida rectangular en tono marfil colgado en estructura dorada' },
+    en: { title: 'Hanging ivory welcome sign on gold frame', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Hanging ivory wedding welcome sign suspended from a gold frame' }
   },
   {
     id: 'p20',
@@ -344,8 +344,8 @@ window.AA_PORTFOLIO = [
     cat: 'letreros',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Letrero de bienvenida 08', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (08)' },
-    en: { title: 'Welcome sign 08', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (08)' }
+    es: { title: 'Letrero de espejo en arco para jardín', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida en espejo con forma de arco instalado sobre jardín' },
+    en: { title: 'Arched mirror welcome sign on lawn', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Arched mirror wedding welcome sign installed outdoors on a green lawn' }
   },
   {
     id: 'p21',
@@ -353,8 +353,8 @@ window.AA_PORTFOLIO = [
     cat: 'letreros',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Letrero de bienvenida 09', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (09)' },
-    en: { title: 'Welcome sign 09', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (09)' }
+    es: { title: 'Letrero vertical minimalista con monograma', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida vertical en tono marfil con monograma tipográfico negro' },
+    en: { title: 'Minimalist tall welcome sign with monogram', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Minimalist tall ivory wedding welcome sign featuring a black typographic monogram' }
   },
   {
     id: 'p22',
@@ -362,8 +362,8 @@ window.AA_PORTFOLIO = [
     cat: 'letreros',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Letrero de bienvenida 10', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (10)' },
-    en: { title: 'Welcome sign 10', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (10)' }
+    es: { title: 'Letrero medio arco marfil con pedestal floral', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida en medio arco marfil acompañado de pedestal con rosas blancas' },
+    en: { title: 'Ivory half-arch welcome sign with floral plinth', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Ivory half-arch wedding welcome sign paired with a white floral plinth' }
   },
   {
     id: 'p23',
@@ -371,8 +371,8 @@ window.AA_PORTFOLIO = [
     cat: 'letreros',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Letrero de bienvenida 11', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (11)' },
-    en: { title: 'Welcome sign 11', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (11)' }
+    es: { title: 'Letrero medio arco frente al mar con flores blancas', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida en medio arco marfil frente al mar con arreglos florales blancos' },
+    en: { title: 'Oceanfront half-arch welcome sign with white florals', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Oceanfront ivory half-arch wedding welcome sign with white floral arrangements' }
   },
   {
     id: 'p24',
@@ -380,8 +380,8 @@ window.AA_PORTFOLIO = [
     cat: 'letreros',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Letrero de bienvenida 12', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (12)' },
-    en: { title: 'Welcome sign 12', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (12)' }
+    es: { title: 'Letrero medio arco blanco con arreglo floral', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida blanco en medio arco con arreglo floral cálido en terraza' },
+    en: { title: 'White half-arch welcome sign with floral arrangement', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'White half-arch wedding welcome sign with a warm floral arrangement on a terrace' }
   },
   {
     id: 'p25',
@@ -389,8 +389,8 @@ window.AA_PORTFOLIO = [
     cat: 'letreros',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Letrero de bienvenida 13', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (13)' },
-    en: { title: 'Welcome sign 13', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (13)' }
+    es: { title: 'Letrero en lino con encaje junto a mesa imperial', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida en lino con encaje instalado junto a mesa imperial frente al mar' },
+    en: { title: 'Lace-trimmed linen sign beside reception table', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Lace-trimmed linen welcome sign beside an oceanfront reception table' }
   },
   {
     id: 'p26',
@@ -398,8 +398,8 @@ window.AA_PORTFOLIO = [
     cat: 'seating',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Seating chart 01', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart personalizado para boda por Amore Atelier (01)' },
-    en: { title: 'Seating chart 01', event: 'Amore Atelier', tag: 'Seating', alt: 'Custom wedding seating chart by Amore Atelier (01)' }
+    es: { title: 'Seating chart tríptico con fotografías enmarcadas', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart tríptico en tonos marfil y salvia con galería de fotografías de la pareja' },
+    en: { title: 'Triptych seating chart with framed couple photos', event: 'Amore Atelier', tag: 'Seating', alt: 'Triptych seating chart in ivory and sage featuring framed couple photographs' }
   },
   {
     id: 'p27',
@@ -407,8 +407,8 @@ window.AA_PORTFOLIO = [
     cat: 'seating',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Seating chart 02', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart personalizado para boda por Amore Atelier (02)' },
-    en: { title: 'Seating chart 02', event: 'Amore Atelier', tag: 'Seating', alt: 'Custom wedding seating chart by Amore Atelier (02)' }
+    es: { title: 'Seating chart doble arco en acrílico y beige', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart de doble arco en acrílico blanco y panel beige con flores' },
+    en: { title: 'Double-arch seating chart in acrylic and beige', event: 'Amore Atelier', tag: 'Seating', alt: 'Double-arch wedding seating chart combining white acrylic and a warm beige panel' }
   },
   {
     id: 'p28',
@@ -416,8 +416,8 @@ window.AA_PORTFOLIO = [
     cat: 'seating',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Seating chart 03', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart personalizado para boda por Amore Atelier (03)' },
-    en: { title: 'Seating chart 03', event: 'Amore Atelier', tag: 'Seating', alt: 'Custom wedding seating chart by Amore Atelier (03)' }
+    es: { title: 'Seating chart triple arco blanco', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart de tres arcos blancos escalonados sobre base blanca con flores' },
+    en: { title: 'Triple-arch white seating chart', event: 'Amore Atelier', tag: 'Seating', alt: 'Triple-arch white wedding seating chart on a matching pedestal with florals' }
   },
   {
     id: 'p29',
@@ -425,8 +425,8 @@ window.AA_PORTFOLIO = [
     cat: 'seating',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Seating chart 04', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart personalizado para boda por Amore Atelier (04)' },
-    en: { title: 'Seating chart 04', event: 'Amore Atelier', tag: 'Seating', alt: 'Custom wedding seating chart by Amore Atelier (04)' }
+    es: { title: 'Seating chart vertical \'Our Favorite People\'', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart vertical blanco con lista de mesas frente al mar' },
+    en: { title: 'Tall \'Our Favorite People\' seating chart', event: 'Amore Atelier', tag: 'Seating', alt: 'Tall white wedding seating chart titled Our Favorite People overlooking the ocean' }
   },
   {
     id: 'p30',
@@ -434,8 +434,8 @@ window.AA_PORTFOLIO = [
     cat: 'seating',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Seating chart 05', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart personalizado para boda por Amore Atelier (05)' },
-    en: { title: 'Seating chart 05', event: 'Amore Atelier', tag: 'Seating', alt: 'Custom wedding seating chart by Amore Atelier (05)' }
+    es: { title: 'Seating chart enmarcado con azulejos talavera', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart enmarcado en madera con borde talavera y azulejos personalizados' },
+    en: { title: 'Framed seating chart with blue talavera tiles', event: 'Amore Atelier', tag: 'Seating', alt: 'Wood-framed seating chart with talavera motif and personalized ceramic tiles' }
   },
   {
     id: 'p31',
@@ -443,8 +443,8 @@ window.AA_PORTFOLIO = [
     cat: 'seating',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Seating chart 06', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart personalizado para boda por Amore Atelier (06)' },
-    en: { title: 'Seating chart 06', event: 'Amore Atelier', tag: 'Seating', alt: 'Custom wedding seating chart by Amore Atelier (06)' }
+    es: { title: 'Detalle de azulejos talavera con lazo azul marino', event: 'Amore Atelier', tag: 'Seating', alt: 'Detalle de azulejos talavera pintados en azul y blanco con tarjetas de lugar y lazo azul marino' },
+    en: { title: 'Detail of talavera tiles with navy ribbon', event: 'Amore Atelier', tag: 'Seating', alt: 'Close-up of blue and white talavera tiles with place cards tied in navy ribbon' }
   },
   {
     id: 'p32',
@@ -452,8 +452,8 @@ window.AA_PORTFOLIO = [
     cat: 'seating',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Seating chart 07', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart personalizado para boda por Amore Atelier (07)' },
-    en: { title: 'Seating chart 07', event: 'Amore Atelier', tag: 'Seating', alt: 'Custom wedding seating chart by Amore Atelier (07)' }
+    es: { title: 'Díptico en doble arco rosa empolvado', event: 'Amore Atelier', tag: 'Seating', alt: 'Díptico de bienvenida y seating chart en doble arco rosa empolvado en jardín' },
+    en: { title: 'Blush double-arch welcome and seating diptych', event: 'Amore Atelier', tag: 'Seating', alt: 'Blush double-arch wedding welcome and seating chart diptych on a garden lawn' }
   },
   {
     id: 'p33',
@@ -461,8 +461,8 @@ window.AA_PORTFOLIO = [
     cat: 'seating',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Seating chart 08', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart personalizado para boda por Amore Atelier (08)' },
-    en: { title: 'Seating chart 08', event: 'Amore Atelier', tag: 'Seating', alt: 'Custom wedding seating chart by Amore Atelier (08)' }
+    es: { title: 'Tarjetas de mesa en portatarjetas de madera', event: 'Amore Atelier', tag: 'Seating', alt: 'Tarjetas individuales de asignación de mesa en portatarjetas de madera con rosas blancas' },
+    en: { title: 'Escort cards on wooden holders', event: 'Amore Atelier', tag: 'Seating', alt: 'Individual wedding escort cards displayed on wooden holders beneath white roses' }
   },
   {
     id: 'p34',
@@ -470,8 +470,8 @@ window.AA_PORTFOLIO = [
     cat: 'seating',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Seating chart 09', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart personalizado para boda por Amore Atelier (09)' },
-    en: { title: 'Seating chart 09', event: 'Amore Atelier', tag: 'Seating', alt: 'Custom wedding seating chart by Amore Atelier (09)' }
+    es: { title: 'Seating chart con sobres en degradado cálido', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart vertical con sobres de colores en degradado cálido para cada invitado' },
+    en: { title: 'Warm gradient envelope seating chart', event: 'Amore Atelier', tag: 'Seating', alt: 'Tall wedding seating chart featuring color-gradient envelopes for each guest' }
   },
   {
     id: 'p35',
@@ -479,8 +479,8 @@ window.AA_PORTFOLIO = [
     cat: 'seating',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Seating chart 10', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart personalizado para boda por Amore Atelier (10)' },
-    en: { title: 'Seating chart 10', event: 'Amore Atelier', tag: 'Seating', alt: 'Custom wedding seating chart by Amore Atelier (10)' }
+    es: { title: 'Seating chart en arco con ilustraciones de ciudades', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart en arco iluminado con velas e ilustraciones de destinos' },
+    en: { title: 'Arched seating chart with illustrated destinations', event: 'Amore Atelier', tag: 'Seating', alt: 'Candlelit arched wedding seating chart featuring illustrated travel destinations' }
   },
   {
     id: 'p36',
@@ -488,8 +488,8 @@ window.AA_PORTFOLIO = [
     cat: 'seating',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Seating chart 11', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart personalizado para boda por Amore Atelier (11)' },
-    en: { title: 'Seating chart 11', event: 'Amore Atelier', tag: 'Seating', alt: 'Custom wedding seating chart by Amore Atelier (11)' }
+    es: { title: 'Seating chart negro con plumillas doradas y guitarra', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart negro temático con plumillas doradas personalizadas y guitarra eléctrica' },
+    en: { title: 'Black seating chart with gold guitar picks', event: 'Amore Atelier', tag: 'Seating', alt: 'Black themed wedding seating chart with custom gold guitar picks and electric guitar' }
   },
   {
     id: 'p37',
@@ -497,8 +497,8 @@ window.AA_PORTFOLIO = [
     cat: 'papeleria',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Menú de boda 01', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú impreso personalizado para boda por Amore Atelier (01)' },
-    en: { title: 'Wedding menu 01', event: 'Amore Atelier', tag: 'Stationery', alt: 'Custom printed wedding menu by Amore Atelier (01)' }
+    es: { title: 'Menú con tarjeta circular y servilleta con borla', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú impreso en papel marfil con tarjeta de nombre circular y servilleta con borla' },
+    en: { title: 'Menu with circular place card and tasseled napkin', event: 'Amore Atelier', tag: 'Stationery', alt: 'Ivory printed wedding menu with circular place card and tasseled linen napkin' }
   },
   {
     id: 'p38',
@@ -506,8 +506,8 @@ window.AA_PORTFOLIO = [
     cat: 'papeleria',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Menú de boda 02', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú impreso personalizado para boda por Amore Atelier (02)' },
-    en: { title: 'Wedding menu 02', event: 'Amore Atelier', tag: 'Stationery', alt: 'Custom printed wedding menu by Amore Atelier (02)' }
+    es: { title: 'Menú tipográfico con clip metálico y tarjeta de lugar', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú blanco con tipografía caligráfica y tarjeta de nombre sujeta con clip metálico' },
+    en: { title: 'Typographic menu with paperclip place card', event: 'Amore Atelier', tag: 'Stationery', alt: 'White wedding menu with calligraphic typography and clipped place card' }
   },
   {
     id: 'p39',
@@ -515,8 +515,8 @@ window.AA_PORTFOLIO = [
     cat: 'papeleria',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Menú de boda 03', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú impreso personalizado para boda por Amore Atelier (03)' },
-    en: { title: 'Wedding menu 03', event: 'Amore Atelier', tag: 'Stationery', alt: 'Custom printed wedding menu by Amore Atelier (03)' }
+    es: { title: 'Menú vertical sobre servilleta azul con ojo turco', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú vertical sobre servilleta azul claro anudada con borla y amuleto de ojo turco' },
+    en: { title: 'Vertical menu on pale blue napkin with evil-eye charm', event: 'Amore Atelier', tag: 'Stationery', alt: 'Vertical wedding menu beside a pale blue napkin with tassel and evil-eye charm' }
   },
   {
     id: 'p40',
@@ -524,8 +524,8 @@ window.AA_PORTFOLIO = [
     cat: 'papeleria',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Menú de boda 04', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú impreso personalizado para boda por Amore Atelier (04)' },
-    en: { title: 'Wedding menu 04', event: 'Amore Atelier', tag: 'Stationery', alt: 'Custom printed wedding menu by Amore Atelier (04)' }
+    es: { title: 'Menú delgado con lazo de organza blanco', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú vertical delgado en papel marfil atado con lazo de organza blanco' },
+    en: { title: 'Slim menu tied with sheer white organza ribbon', event: 'Amore Atelier', tag: 'Stationery', alt: 'Slim ivory wedding menu tied at the top with a sheer white organza ribbon' }
   },
   {
     id: 'p41',
@@ -533,8 +533,8 @@ window.AA_PORTFOLIO = [
     cat: 'papeleria',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Menú de boda 05', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú impreso personalizado para boda por Amore Atelier (05)' },
-    en: { title: 'Wedding menu 05', event: 'Amore Atelier', tag: 'Stationery', alt: 'Custom printed wedding menu by Amore Atelier (05)' }
+    es: { title: 'Menú sobre servilleta verde olivo con tarjeta QR', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú impreso acompañado de servilleta verde salvia texturizada y tarjeta QR' },
+    en: { title: 'Menu on sage napkin with QR photo card', event: 'Amore Atelier', tag: 'Stationery', alt: 'Printed wedding menu paired with a textured sage napkin and QR photo card' }
   },
   {
     id: 'p42',
@@ -542,8 +542,8 @@ window.AA_PORTFOLIO = [
     cat: 'papeleria',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Menú de boda 06', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú impreso personalizado para boda por Amore Atelier (06)' },
-    en: { title: 'Wedding menu 06', event: 'Amore Atelier', tag: 'Stationery', alt: 'Custom printed wedding menu by Amore Atelier (06)' }
+    es: { title: 'Menú blanco con marco floral dorado', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú vertical blanco con borde floral dorado sobre mesa de boda con flores' },
+    en: { title: 'White menu with gold floral border', event: 'Amore Atelier', tag: 'Stationery', alt: 'White wedding menu with gold floral border displayed on a floral reception table' }
   },
   {
     id: 'p43',
@@ -551,8 +551,8 @@ window.AA_PORTFOLIO = [
     cat: 'papeleria',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Menú de boda 07', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú impreso personalizado para boda por Amore Atelier (07)' },
-    en: { title: 'Wedding menu 07', event: 'Amore Atelier', tag: 'Stationery', alt: 'Custom printed wedding menu by Amore Atelier (07)' }
+    es: { title: 'Tarjeta de menú con monograma dorado en base acrílica', event: 'Amore Atelier', tag: 'Papelería', alt: 'Tarjeta de menú blanca con monograma dorado y marco floral sobre base' },
+    en: { title: 'Gold-monogrammed menu card on stand', event: 'Amore Atelier', tag: 'Stationery', alt: 'White wedding menu card with gold monogram and floral border on a tabletop stand' }
   },
   {
     id: 'p44',
@@ -560,8 +560,8 @@ window.AA_PORTFOLIO = [
     cat: 'papeleria',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Menú de boda 08', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú impreso personalizado para boda por Amore Atelier (08)' },
-    en: { title: 'Wedding menu 08', event: 'Amore Atelier', tag: 'Stationery', alt: 'Custom printed wedding menu by Amore Atelier (08)' }
+    es: { title: 'Menú festoneado con detalle de madera grabada', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú de boda con borde festoneado y etiqueta circular de madera grabada con fecha' },
+    en: { title: 'Scalloped-edge menu with engraved wood tag', event: 'Amore Atelier', tag: 'Stationery', alt: 'Scalloped-edge wedding menu accented with an engraved wooden date tag' }
   },
   {
     id: 'p45',
@@ -569,8 +569,8 @@ window.AA_PORTFOLIO = [
     cat: 'papeleria',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Menú de barra 01', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Menú de barra personalizado para boda por Amore Atelier (01)' },
-    en: { title: 'Bar menu 01', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'Custom wedding bar menu by Amore Atelier (01)' }
+    es: { title: 'Menú de barra ilustrado en marco dorado', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Menú de barra con ilustraciones de cócteles en marco dorado junto a arreglo floral' },
+    en: { title: 'Illustrated bar menu in gold frame', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'Illustrated wedding bar menu in a gold frame beside a floral arrangement' }
   },
   {
     id: 'p46',
@@ -578,8 +578,8 @@ window.AA_PORTFOLIO = [
     cat: 'papeleria',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Menú de barra 02', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Menú de barra personalizado para boda por Amore Atelier (02)' },
-    en: { title: 'Bar menu 02', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'Custom wedding bar menu by Amore Atelier (02)' }
+    es: { title: 'Menú de barra troquelado con cócteles ilustrados', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Menú de barra blanco de pie con cócteles ilustrados en acuarela' },
+    en: { title: 'Die-cut bar menu with illustrated cocktails', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'Freestanding white wedding bar menu with watercolor cocktail illustrations' }
   },
   {
     id: 'p47',
@@ -587,8 +587,8 @@ window.AA_PORTFOLIO = [
     cat: 'papeleria',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Menú de barra 03', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Menú de barra personalizado para boda por Amore Atelier (03)' },
-    en: { title: 'Bar menu 03', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'Custom wedding bar menu by Amore Atelier (03)' }
+    es: { title: 'Menú de barra medio arco con cócteles ilustrados', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Menú de barra en medio arco blanco con cócteles ilustrados y rosas' },
+    en: { title: 'Half-arch bar menu with illustrated cocktails', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'White half-arch wedding bar menu with illustrated cocktails beside roses' }
   },
   {
     id: 'p48',
@@ -596,8 +596,8 @@ window.AA_PORTFOLIO = [
     cat: 'papeleria',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Menú de barra 04', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Menú de barra personalizado para boda por Amore Atelier (04)' },
-    en: { title: 'Bar menu 04', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'Custom wedding bar menu by Amore Atelier (04)' }
+    es: { title: 'Letrero de barra en lino ilustrado con mascotas', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Letrero colgante en lino blanco para barra con ilustraciones personalizadas de mascotas' },
+    en: { title: 'Linen bar banner with custom pet illustrations', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'Hanging white linen wedding bar banner featuring custom pet illustrations' }
   },
   {
     id: 'p49',
@@ -605,8 +605,8 @@ window.AA_PORTFOLIO = [
     cat: 'papeleria',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Menú de barra 05', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Menú de barra personalizado para boda por Amore Atelier (05)' },
-    en: { title: 'Bar menu 05', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'Custom wedding bar menu by Amore Atelier (05)' }
+    es: { title: 'Menú de barra medio arco con azulejo azul e ilustraciones', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Menú de barra en medio arco con cenefa de azulejo azul e ilustraciones de mascotas' },
+    en: { title: 'Half-arch signature cocktail menu with blue tile motif', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'Half-arch signature cocktail menu with blue tile border and pet portraits' }
   },
   {
     id: 'p50',
@@ -614,8 +614,8 @@ window.AA_PORTFOLIO = [
     cat: 'papeleria',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Menú de barra 06', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Menú de barra personalizado para boda por Amore Atelier (06)' },
-    en: { title: 'Bar menu 06', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'Custom wedding bar menu by Amore Atelier (06)' }
+    es: { title: 'Menú de barra medio arco \'Ruby Sunset & Cucumber Smash\'', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Menú de barra en medio arco blanco con ilustraciones de cócteles sobre barra de piedra' },
+    en: { title: 'Half-arch bar menu with watercolor cocktail art', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'White half-arch wedding bar menu with watercolor cocktail illustrations' }
   },
   {
     id: 'p51',
@@ -623,8 +623,8 @@ window.AA_PORTFOLIO = [
     cat: 'papeleria',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Menú de barra 07', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Menú de barra personalizado para boda por Amore Atelier (07)' },
-    en: { title: 'Bar menu 07', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'Custom wedding bar menu by Amore Atelier (07)' }
+    es: { title: 'Letrero \'The Bar\' en piedra travertino natural', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Letrero de barra tallado en piedra travertino natural con menú de cócteles y vinos' },
+    en: { title: 'Natural travertine stone bar menu', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'Custom wedding bar menu printed on natural travertine stone slab' }
   },
   {
     id: 'p52',
@@ -632,8 +632,8 @@ window.AA_PORTFOLIO = [
     cat: 'papeleria',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Recuerdo de boda 01', event: 'Amore Atelier', tag: 'Recuerdos', alt: 'Recuerdo personalizado para boda por Amore Atelier (01)' },
-    en: { title: 'Wedding favor 01', event: 'Amore Atelier', tag: 'Favors', alt: 'Custom wedding favor by Amore Atelier (01)' }
+    es: { title: 'Tarjeta de mesa \'Capture the Love\' con código QR', event: 'Amore Atelier', tag: 'Recuerdos', alt: 'Tarjeta impresa para mesa con código QR para compartir fotos de la boda' },
+    en: { title: '\'Capture the Love\' QR photo-sharing table card', event: 'Amore Atelier', tag: 'Favors', alt: 'Printed wedding table card with QR code for guests to share event photos' }
   },
   {
     id: 'p53',
@@ -641,8 +641,8 @@ window.AA_PORTFOLIO = [
     cat: 'papeleria',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Recuerdo de boda 02', event: 'Amore Atelier', tag: 'Recuerdos', alt: 'Recuerdo personalizado para boda por Amore Atelier (02)' },
-    en: { title: 'Wedding favor 02', event: 'Amore Atelier', tag: 'Favors', alt: 'Custom wedding favor by Amore Atelier (02)' }
+    es: { title: 'Azulejo talavera con lazo azul marino y ojo turco', event: 'Amore Atelier', tag: 'Recuerdos', alt: 'Recuerdo de boda en azulejo talavera con tarjeta personalizada, lazo azul y ojo turco' },
+    en: { title: 'Talavera tile favor with navy ribbon and evil-eye tassel', event: 'Amore Atelier', tag: 'Favors', alt: 'Talavera tile wedding favor with personalized name card, navy ribbon, and evil-eye tassel' }
   },
   {
     id: 'p54',
@@ -650,8 +650,8 @@ window.AA_PORTFOLIO = [
     cat: 'papeleria',
     ratio: '3 / 4',
     pos: '50% 50%',
-    es: { title: 'Recuerdo de boda 03', event: 'Amore Atelier', tag: 'Recuerdos', alt: 'Recuerdo personalizado para boda por Amore Atelier (03)' },
-    en: { title: 'Wedding favor 03', event: 'Amore Atelier', tag: 'Favors', alt: 'Custom wedding favor by Amore Atelier (03)' }
+    es: { title: 'Estación de libro de firmas con cámara instantánea', event: 'Amore Atelier', tag: 'Recuerdos', alt: 'Estación de libro de firmas de boda con letrero, cámara instantánea y libro de recuerdos' },
+    en: { title: 'Guest book station with instant camera and signage', event: 'Amore Atelier', tag: 'Favors', alt: 'Wedding guest book station featuring custom signage, instant camera, and keepsake book' }
   }
 ];
 
