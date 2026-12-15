@@ -274,6 +274,385 @@ window.AA_PORTFOLIO = [
     es: { title: 'Abanicos festoneados con base personalizada', event: 'Eli & Adolfo', tag: 'Papelería', alt: 'Abanico menú festoneado a rayas cálidas con nombre de invitado en base kraft' },
     en: { title: 'Scalloped striped fan menus', event: 'Eli & Adolfo', tag: 'Stationery', alt: 'Scalloped striped wedding fan menu with personalized guest name on kraft handle' }
   }
+,
+  {
+    id: 'p13',
+    src: 'assets/catalog/ws/ws-01-wel-come-10.webp',
+    cat: 'letreros',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Letrero de bienvenida 01', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (01)' },
+    en: { title: 'Welcome sign 01', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (01)' }
+  },
+  {
+    id: 'p14',
+    src: 'assets/catalog/ws/ws-02-welcome-1.webp',
+    cat: 'letreros',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Letrero de bienvenida 02', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (02)' },
+    en: { title: 'Welcome sign 02', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (02)' }
+  },
+  {
+    id: 'p15',
+    src: 'assets/catalog/ws/ws-03-welcome-2.webp',
+    cat: 'letreros',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Letrero de bienvenida 03', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (03)' },
+    en: { title: 'Welcome sign 03', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (03)' }
+  },
+  {
+    id: 'p16',
+    src: 'assets/catalog/ws/ws-04-welcome-4.webp',
+    cat: 'letreros',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Letrero de bienvenida 04', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (04)' },
+    en: { title: 'Welcome sign 04', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (04)' }
+  },
+  {
+    id: 'p17',
+    src: 'assets/catalog/ws/ws-05-welcome-6.webp',
+    cat: 'letreros',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Letrero de bienvenida 05', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (05)' },
+    en: { title: 'Welcome sign 05', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (05)' }
+  },
+  {
+    id: 'p18',
+    src: 'assets/catalog/ws/ws-06-welcome-7.webp',
+    cat: 'letreros',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Letrero de bienvenida 06', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (06)' },
+    en: { title: 'Welcome sign 06', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (06)' }
+  },
+  {
+    id: 'p19',
+    src: 'assets/catalog/ws/ws-07-welcome-8.webp',
+    cat: 'letreros',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Letrero de bienvenida 07', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (07)' },
+    en: { title: 'Welcome sign 07', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (07)' }
+  },
+  {
+    id: 'p20',
+    src: 'assets/catalog/ws/ws-08-welcome-9.webp',
+    cat: 'letreros',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Letrero de bienvenida 08', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (08)' },
+    en: { title: 'Welcome sign 08', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (08)' }
+  },
+  {
+    id: 'p21',
+    src: 'assets/catalog/ws/ws-09-welcome-11.webp',
+    cat: 'letreros',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Letrero de bienvenida 09', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (09)' },
+    en: { title: 'Welcome sign 09', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (09)' }
+  },
+  {
+    id: 'p22',
+    src: 'assets/catalog/ws/ws-10-welcome-12.webp',
+    cat: 'letreros',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Letrero de bienvenida 10', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (10)' },
+    en: { title: 'Welcome sign 10', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (10)' }
+  },
+  {
+    id: 'p23',
+    src: 'assets/catalog/ws/ws-11-welcome-13.webp',
+    cat: 'letreros',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Letrero de bienvenida 11', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (11)' },
+    en: { title: 'Welcome sign 11', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (11)' }
+  },
+  {
+    id: 'p24',
+    src: 'assets/catalog/ws/ws-12-welcome3.webp',
+    cat: 'letreros',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Letrero de bienvenida 12', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (12)' },
+    en: { title: 'Welcome sign 12', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (12)' }
+  },
+  {
+    id: 'p25',
+    src: 'assets/catalog/ws/ws-13-welcome5.webp',
+    cat: 'letreros',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Letrero de bienvenida 13', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida personalizado para boda por Amore Atelier (13)' },
+    en: { title: 'Welcome sign 13', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Custom wedding welcome sign by Amore Atelier (13)' }
+  },
+  {
+    id: 'p26',
+    src: 'assets/catalog/sc/sc-01-seating-1.webp',
+    cat: 'seating',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Seating chart 01', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart personalizado para boda por Amore Atelier (01)' },
+    en: { title: 'Seating chart 01', event: 'Amore Atelier', tag: 'Seating', alt: 'Custom wedding seating chart by Amore Atelier (01)' }
+  },
+  {
+    id: 'p27',
+    src: 'assets/catalog/sc/sc-02-seating-2.webp',
+    cat: 'seating',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Seating chart 02', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart personalizado para boda por Amore Atelier (02)' },
+    en: { title: 'Seating chart 02', event: 'Amore Atelier', tag: 'Seating', alt: 'Custom wedding seating chart by Amore Atelier (02)' }
+  },
+  {
+    id: 'p28',
+    src: 'assets/catalog/sc/sc-03-seating-3.webp',
+    cat: 'seating',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Seating chart 03', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart personalizado para boda por Amore Atelier (03)' },
+    en: { title: 'Seating chart 03', event: 'Amore Atelier', tag: 'Seating', alt: 'Custom wedding seating chart by Amore Atelier (03)' }
+  },
+  {
+    id: 'p29',
+    src: 'assets/catalog/sc/sc-04-seating-4.webp',
+    cat: 'seating',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Seating chart 04', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart personalizado para boda por Amore Atelier (04)' },
+    en: { title: 'Seating chart 04', event: 'Amore Atelier', tag: 'Seating', alt: 'Custom wedding seating chart by Amore Atelier (04)' }
+  },
+  {
+    id: 'p30',
+    src: 'assets/catalog/sc/sc-05-seating-5.webp',
+    cat: 'seating',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Seating chart 05', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart personalizado para boda por Amore Atelier (05)' },
+    en: { title: 'Seating chart 05', event: 'Amore Atelier', tag: 'Seating', alt: 'Custom wedding seating chart by Amore Atelier (05)' }
+  },
+  {
+    id: 'p31',
+    src: 'assets/catalog/sc/sc-06-seating-6-1.webp',
+    cat: 'seating',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Seating chart 06', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart personalizado para boda por Amore Atelier (06)' },
+    en: { title: 'Seating chart 06', event: 'Amore Atelier', tag: 'Seating', alt: 'Custom wedding seating chart by Amore Atelier (06)' }
+  },
+  {
+    id: 'p32',
+    src: 'assets/catalog/sc/sc-07-seating-7.webp',
+    cat: 'seating',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Seating chart 07', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart personalizado para boda por Amore Atelier (07)' },
+    en: { title: 'Seating chart 07', event: 'Amore Atelier', tag: 'Seating', alt: 'Custom wedding seating chart by Amore Atelier (07)' }
+  },
+  {
+    id: 'p33',
+    src: 'assets/catalog/sc/sc-08-seating-8-1.webp',
+    cat: 'seating',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Seating chart 08', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart personalizado para boda por Amore Atelier (08)' },
+    en: { title: 'Seating chart 08', event: 'Amore Atelier', tag: 'Seating', alt: 'Custom wedding seating chart by Amore Atelier (08)' }
+  },
+  {
+    id: 'p34',
+    src: 'assets/catalog/sc/sc-09-seating-9.webp',
+    cat: 'seating',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Seating chart 09', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart personalizado para boda por Amore Atelier (09)' },
+    en: { title: 'Seating chart 09', event: 'Amore Atelier', tag: 'Seating', alt: 'Custom wedding seating chart by Amore Atelier (09)' }
+  },
+  {
+    id: 'p35',
+    src: 'assets/catalog/sc/sc-10-seating-10.webp',
+    cat: 'seating',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Seating chart 10', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart personalizado para boda por Amore Atelier (10)' },
+    en: { title: 'Seating chart 10', event: 'Amore Atelier', tag: 'Seating', alt: 'Custom wedding seating chart by Amore Atelier (10)' }
+  },
+  {
+    id: 'p36',
+    src: 'assets/catalog/sc/sc-11-seating-14.webp',
+    cat: 'seating',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Seating chart 11', event: 'Amore Atelier', tag: 'Seating', alt: 'Seating chart personalizado para boda por Amore Atelier (11)' },
+    en: { title: 'Seating chart 11', event: 'Amore Atelier', tag: 'Seating', alt: 'Custom wedding seating chart by Amore Atelier (11)' }
+  },
+  {
+    id: 'p37',
+    src: 'assets/catalog/m/m-01-menu-1.webp',
+    cat: 'papeleria',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Menú de boda 01', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú impreso personalizado para boda por Amore Atelier (01)' },
+    en: { title: 'Wedding menu 01', event: 'Amore Atelier', tag: 'Stationery', alt: 'Custom printed wedding menu by Amore Atelier (01)' }
+  },
+  {
+    id: 'p38',
+    src: 'assets/catalog/m/m-02-menu-2.webp',
+    cat: 'papeleria',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Menú de boda 02', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú impreso personalizado para boda por Amore Atelier (02)' },
+    en: { title: 'Wedding menu 02', event: 'Amore Atelier', tag: 'Stationery', alt: 'Custom printed wedding menu by Amore Atelier (02)' }
+  },
+  {
+    id: 'p39',
+    src: 'assets/catalog/m/m-03-menu-3.webp',
+    cat: 'papeleria',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Menú de boda 03', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú impreso personalizado para boda por Amore Atelier (03)' },
+    en: { title: 'Wedding menu 03', event: 'Amore Atelier', tag: 'Stationery', alt: 'Custom printed wedding menu by Amore Atelier (03)' }
+  },
+  {
+    id: 'p40',
+    src: 'assets/catalog/m/m-04-menu-4.webp',
+    cat: 'papeleria',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Menú de boda 04', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú impreso personalizado para boda por Amore Atelier (04)' },
+    en: { title: 'Wedding menu 04', event: 'Amore Atelier', tag: 'Stationery', alt: 'Custom printed wedding menu by Amore Atelier (04)' }
+  },
+  {
+    id: 'p41',
+    src: 'assets/catalog/m/m-05-men-5.webp',
+    cat: 'papeleria',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Menú de boda 05', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú impreso personalizado para boda por Amore Atelier (05)' },
+    en: { title: 'Wedding menu 05', event: 'Amore Atelier', tag: 'Stationery', alt: 'Custom printed wedding menu by Amore Atelier (05)' }
+  },
+  {
+    id: 'p42',
+    src: 'assets/catalog/m/m-06-men-6.webp',
+    cat: 'papeleria',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Menú de boda 06', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú impreso personalizado para boda por Amore Atelier (06)' },
+    en: { title: 'Wedding menu 06', event: 'Amore Atelier', tag: 'Stationery', alt: 'Custom printed wedding menu by Amore Atelier (06)' }
+  },
+  {
+    id: 'p43',
+    src: 'assets/catalog/m/m-07-men-7.webp',
+    cat: 'papeleria',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Menú de boda 07', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú impreso personalizado para boda por Amore Atelier (07)' },
+    en: { title: 'Wedding menu 07', event: 'Amore Atelier', tag: 'Stationery', alt: 'Custom printed wedding menu by Amore Atelier (07)' }
+  },
+  {
+    id: 'p44',
+    src: 'assets/catalog/m/m-08-men-8.webp',
+    cat: 'papeleria',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Menú de boda 08', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú impreso personalizado para boda por Amore Atelier (08)' },
+    en: { title: 'Wedding menu 08', event: 'Amore Atelier', tag: 'Stationery', alt: 'Custom printed wedding menu by Amore Atelier (08)' }
+  },
+  {
+    id: 'p45',
+    src: 'assets/catalog/mb/mb-01-bar-1.webp',
+    cat: 'papeleria',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Menú de barra 01', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Menú de barra personalizado para boda por Amore Atelier (01)' },
+    en: { title: 'Bar menu 01', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'Custom wedding bar menu by Amore Atelier (01)' }
+  },
+  {
+    id: 'p46',
+    src: 'assets/catalog/mb/mb-02-bar-2.webp',
+    cat: 'papeleria',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Menú de barra 02', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Menú de barra personalizado para boda por Amore Atelier (02)' },
+    en: { title: 'Bar menu 02', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'Custom wedding bar menu by Amore Atelier (02)' }
+  },
+  {
+    id: 'p47',
+    src: 'assets/catalog/mb/mb-03-bar-3-jpeg.webp',
+    cat: 'papeleria',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Menú de barra 03', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Menú de barra personalizado para boda por Amore Atelier (03)' },
+    en: { title: 'Bar menu 03', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'Custom wedding bar menu by Amore Atelier (03)' }
+  },
+  {
+    id: 'p48',
+    src: 'assets/catalog/mb/mb-04-bar-4-m-1.webp',
+    cat: 'papeleria',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Menú de barra 04', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Menú de barra personalizado para boda por Amore Atelier (04)' },
+    en: { title: 'Bar menu 04', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'Custom wedding bar menu by Amore Atelier (04)' }
+  },
+  {
+    id: 'p49',
+    src: 'assets/catalog/mb/mb-05-bar-5.webp',
+    cat: 'papeleria',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Menú de barra 05', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Menú de barra personalizado para boda por Amore Atelier (05)' },
+    en: { title: 'Bar menu 05', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'Custom wedding bar menu by Amore Atelier (05)' }
+  },
+  {
+    id: 'p50',
+    src: 'assets/catalog/mb/mb-06-bar-6.webp',
+    cat: 'papeleria',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Menú de barra 06', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Menú de barra personalizado para boda por Amore Atelier (06)' },
+    en: { title: 'Bar menu 06', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'Custom wedding bar menu by Amore Atelier (06)' }
+  },
+  {
+    id: 'p51',
+    src: 'assets/catalog/mb/mb-07-bar-7.webp',
+    cat: 'papeleria',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Menú de barra 07', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Menú de barra personalizado para boda por Amore Atelier (07)' },
+    en: { title: 'Bar menu 07', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'Custom wedding bar menu by Amore Atelier (07)' }
+  },
+  {
+    id: 'p52',
+    src: 'assets/catalog/wf/wf-01-recuerdo-2.webp',
+    cat: 'papeleria',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Recuerdo de boda 01', event: 'Amore Atelier', tag: 'Recuerdos', alt: 'Recuerdo personalizado para boda por Amore Atelier (01)' },
+    en: { title: 'Wedding favor 01', event: 'Amore Atelier', tag: 'Favors', alt: 'Custom wedding favor by Amore Atelier (01)' }
+  },
+  {
+    id: 'p53',
+    src: 'assets/catalog/wf/wf-02-recuerdo-1.webp',
+    cat: 'papeleria',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Recuerdo de boda 02', event: 'Amore Atelier', tag: 'Recuerdos', alt: 'Recuerdo personalizado para boda por Amore Atelier (02)' },
+    en: { title: 'Wedding favor 02', event: 'Amore Atelier', tag: 'Favors', alt: 'Custom wedding favor by Amore Atelier (02)' }
+  },
+  {
+    id: 'p54',
+    src: 'assets/catalog/wf/wf-03-recuerdo-3-png.webp',
+    cat: 'papeleria',
+    ratio: '3 / 4',
+    pos: '50% 50%',
+    es: { title: 'Recuerdo de boda 03', event: 'Amore Atelier', tag: 'Recuerdos', alt: 'Recuerdo personalizado para boda por Amore Atelier (03)' },
+    en: { title: 'Wedding favor 03', event: 'Amore Atelier', tag: 'Favors', alt: 'Custom wedding favor by Amore Atelier (03)' }
+  }
 ];
 
 window.AA_FEATURED = ['p01', 'p02', 'p03'];
@@ -285,7 +664,7 @@ window.AA_SERVICE_CATALOGS = [
     cover: 'assets/services/ws.jpg?v=20261214',
     es: { title: 'Letreros de bienvenida', sub: 'Welcome Sign' },
     en: { title: 'Welcome Signs', sub: 'Letreros de bienvenida' },
-    items: ['p01', 'p05']
+    items: ['p01', 'p05', 'p13', 'p14', 'p15', 'p16', 'p17', 'p18', 'p19', 'p20', 'p21', 'p22', 'p23', 'p24', 'p25']
   },
   {
     id: 'sc',
@@ -293,7 +672,7 @@ window.AA_SERVICE_CATALOGS = [
     cover: 'assets/services/sc.jpg?v=20261214',
     es: { title: 'Asignación de asientos', sub: 'Seating Chart' },
     en: { title: 'Seating Charts', sub: 'Asignación de asientos' },
-    items: ['p02', 'p06', 'p09']
+    items: ['p02', 'p06', 'p09', 'p26', 'p27', 'p28', 'p29', 'p30', 'p31', 'p32', 'p33', 'p34', 'p35', 'p36']
   },
   {
     id: 'm',
@@ -301,7 +680,7 @@ window.AA_SERVICE_CATALOGS = [
     cover: 'assets/services/m.jpg?v=20261214',
     es: { title: 'Menús', sub: 'Menus' },
     en: { title: 'Menus', sub: 'Menús' },
-    items: ['p03', 'p07', 'p10', 'p12']
+    items: ['p03', 'p07', 'p10', 'p12', 'p37', 'p38', 'p39', 'p40', 'p41', 'p42', 'p43', 'p44']
   },
   {
     id: 'mb',
@@ -309,7 +688,7 @@ window.AA_SERVICE_CATALOGS = [
     cover: 'assets/services/mb.jpg?v=20261214',
     es: { title: 'Menu Bar', sub: 'Menú de barra' },
     en: { title: 'Menu Bar', sub: 'Bar Menus' },
-    items: ['p08']
+    items: ['p08', 'p45', 'p46', 'p47', 'p48', 'p49', 'p50', 'p51']
   },
   {
     id: 'pc',
@@ -325,7 +704,7 @@ window.AA_SERVICE_CATALOGS = [
     cover: 'assets/services/wf.jpg?v=20261214',
     es: { title: 'Recuerdos de boda', sub: 'Wedding Favors' },
     en: { title: 'Wedding Favors', sub: 'Recuerdos de boda' },
-    items: []
+    items: ['p52', 'p53', 'p54']
   },
   {
     id: 'we',

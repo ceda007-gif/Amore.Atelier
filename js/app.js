@@ -729,9 +729,31 @@
     window.addEventListener('resize', syncHeroVideo, { passive: true });
   }
 
+  function setupSmoothPageTransitions() {
+    window.addEventListener('pageshow', () => {
+      document.documentElement.classList.remove('aa-is-leaving');
+    });
+    document.addEventListener('click', (e) => {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
+      const rawHref = a.getAttribute('href') || '';
+      if (!rawHref || rawHref.startsWith('#') || rawHref.startsWith('mailto:') || rawHref.startsWith('tel:') || rawHref.startsWith('javascript:')) return;
+      let dest;
+      try { dest = new URL(a.href, window.location.href); } catch { return; }
+      if (dest.origin !== window.location.origin) return;
+      if (dest.pathname === window.location.pathname && dest.search === window.location.search) return;
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      e.preventDefault();
+      document.documentElement.classList.add('aa-is-leaving');
+      setTimeout(() => { window.location.href = dest.href; }, 400);
+    });
+  }
+
   function init() {
     setupRevealObserver();
     bindStaticEvents();
+    setupSmoothPageTransitions();
     renderAll();
     applyRoute();
   }
