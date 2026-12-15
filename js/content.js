@@ -312,15 +312,6 @@ window.AA_PORTFOLIO = [
     en: { title: 'Lace-trimmed linen welcome sign on gold stand', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Lace-trimmed white linen wedding welcome sign hanging on a gold metal stand' }
   },
   {
-    id: 'p17',
-    src: 'assets/catalog/ws/ws-05-welcome-6.webp',
-    cat: 'letreros',
-    ratio: '3 / 4',
-    pos: '50% 50%',
-    es: { title: 'Letrero en lino sobre caballete de madera', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida en lino blanco montado en caballete de madera' },
-    en: { title: 'Linen welcome sign on wooden easel', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'White linen wedding welcome sign displayed on a wooden easel' }
-  },
-  {
     id: 'p18',
     src: 'assets/catalog/ws/ws-06-welcome-7.webp',
     cat: 'letreros',
@@ -373,15 +364,6 @@ window.AA_PORTFOLIO = [
     pos: '50% 50%',
     es: { title: 'Letrero medio arco frente al mar con flores blancas', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida en medio arco marfil frente al mar con arreglos florales blancos' },
     en: { title: 'Oceanfront half-arch welcome sign with white florals', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'Oceanfront ivory half-arch wedding welcome sign with white floral arrangements' }
-  },
-  {
-    id: 'p24',
-    src: 'assets/catalog/ws/ws-12-welcome3.webp',
-    cat: 'letreros',
-    ratio: '3 / 4',
-    pos: '50% 50%',
-    es: { title: 'Letrero medio arco blanco con arreglo floral', event: 'Amore Atelier', tag: 'Letreros', alt: 'Letrero de bienvenida blanco en medio arco con arreglo floral cálido en terraza' },
-    en: { title: 'White half-arch welcome sign with floral arrangement', event: 'Amore Atelier', tag: 'Welcome signs', alt: 'White half-arch wedding welcome sign with a warm floral arrangement on a terrace' }
   },
   {
     id: 'p25',
@@ -456,15 +438,6 @@ window.AA_PORTFOLIO = [
     en: { title: 'Blush double-arch welcome and seating diptych', event: 'Amore Atelier', tag: 'Seating', alt: 'Blush double-arch wedding welcome and seating chart diptych on a garden lawn' }
   },
   {
-    id: 'p33',
-    src: 'assets/catalog/sc/sc-08-seating-8-1.webp',
-    cat: 'seating',
-    ratio: '3 / 4',
-    pos: '50% 50%',
-    es: { title: 'Tarjetas de mesa en portatarjetas de madera', event: 'Amore Atelier', tag: 'Seating', alt: 'Tarjetas individuales de asignación de mesa en portatarjetas de madera con rosas blancas' },
-    en: { title: 'Escort cards on wooden holders', event: 'Amore Atelier', tag: 'Seating', alt: 'Individual wedding escort cards displayed on wooden holders beneath white roses' }
-  },
-  {
     id: 'p34',
     src: 'assets/catalog/sc/sc-09-seating-9.webp',
     cat: 'seating',
@@ -519,33 +492,6 @@ window.AA_PORTFOLIO = [
     en: { title: 'Vertical menu on pale blue napkin with evil-eye charm', event: 'Amore Atelier', tag: 'Stationery', alt: 'Vertical wedding menu beside a pale blue napkin with tassel and evil-eye charm' }
   },
   {
-    id: 'p40',
-    src: 'assets/catalog/m/m-04-menu-4.webp',
-    cat: 'papeleria',
-    ratio: '3 / 4',
-    pos: '50% 50%',
-    es: { title: 'Menú delgado con lazo de organza blanco', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú vertical delgado en papel marfil atado con lazo de organza blanco' },
-    en: { title: 'Slim menu tied with sheer white organza ribbon', event: 'Amore Atelier', tag: 'Stationery', alt: 'Slim ivory wedding menu tied at the top with a sheer white organza ribbon' }
-  },
-  {
-    id: 'p41',
-    src: 'assets/catalog/m/m-05-men-5.webp',
-    cat: 'papeleria',
-    ratio: '3 / 4',
-    pos: '50% 50%',
-    es: { title: 'Menú sobre servilleta verde olivo con tarjeta QR', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú impreso acompañado de servilleta verde salvia texturizada y tarjeta QR' },
-    en: { title: 'Menu on sage napkin with QR photo card', event: 'Amore Atelier', tag: 'Stationery', alt: 'Printed wedding menu paired with a textured sage napkin and QR photo card' }
-  },
-  {
-    id: 'p42',
-    src: 'assets/catalog/m/m-06-men-6.webp',
-    cat: 'papeleria',
-    ratio: '3 / 4',
-    pos: '50% 50%',
-    es: { title: 'Menú blanco con marco floral dorado', event: 'Amore Atelier', tag: 'Papelería', alt: 'Menú vertical blanco con borde floral dorado sobre mesa de boda con flores' },
-    en: { title: 'White menu with gold floral border', event: 'Amore Atelier', tag: 'Stationery', alt: 'White wedding menu with gold floral border displayed on a floral reception table' }
-  },
-  {
     id: 'p43',
     src: 'assets/catalog/m/m-07-men-7.webp',
     cat: 'papeleria',
@@ -589,15 +535,6 @@ window.AA_PORTFOLIO = [
     pos: '50% 50%',
     es: { title: 'Menú de barra medio arco con cócteles ilustrados', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Menú de barra en medio arco blanco con cócteles ilustrados y rosas' },
     en: { title: 'Half-arch bar menu with illustrated cocktails', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'White half-arch wedding bar menu with illustrated cocktails beside roses' }
-  },
-  {
-    id: 'p48',
-    src: 'assets/catalog/mb/mb-04-bar-4-m-1.webp',
-    cat: 'papeleria',
-    ratio: '3 / 4',
-    pos: '50% 50%',
-    es: { title: 'Letrero de barra en lino ilustrado con mascotas', event: 'Amore Atelier', tag: 'Menu Bar', alt: 'Letrero colgante en lino blanco para barra con ilustraciones personalizadas de mascotas' },
-    en: { title: 'Linen bar banner with custom pet illustrations', event: 'Amore Atelier', tag: 'Bar Menu', alt: 'Hanging white linen wedding bar banner featuring custom pet illustrations' }
   },
   {
     id: 'p49',
@@ -664,7 +601,7 @@ window.AA_SERVICE_CATALOGS = [
     cover: 'assets/services/ws.jpg?v=20261214',
     es: { title: 'Letreros de bienvenida', sub: 'Welcome Sign' },
     en: { title: 'Welcome Signs', sub: 'Letreros de bienvenida' },
-    items: ['p01', 'p05', 'p13', 'p14', 'p15', 'p16', 'p17', 'p18', 'p19', 'p20', 'p21', 'p22', 'p23', 'p24', 'p25']
+    items: ['p01', 'p05', 'p13', 'p14', 'p15', 'p16', 'p18', 'p19', 'p20', 'p21', 'p22', 'p23', 'p25']
   },
   {
     id: 'sc',
@@ -672,7 +609,7 @@ window.AA_SERVICE_CATALOGS = [
     cover: 'assets/services/sc.jpg?v=20261214',
     es: { title: 'Asignación de asientos', sub: 'Seating Chart' },
     en: { title: 'Seating Charts', sub: 'Asignación de asientos' },
-    items: ['p02', 'p06', 'p09', 'p26', 'p27', 'p28', 'p29', 'p30', 'p31', 'p32', 'p33', 'p34', 'p35', 'p36']
+    items: ['p02', 'p06', 'p09', 'p26', 'p27', 'p28', 'p29', 'p30', 'p31', 'p32', 'p34', 'p35', 'p36']
   },
   {
     id: 'm',
@@ -680,7 +617,7 @@ window.AA_SERVICE_CATALOGS = [
     cover: 'assets/services/m.jpg?v=20261214',
     es: { title: 'Menús', sub: 'Menus' },
     en: { title: 'Menus', sub: 'Menús' },
-    items: ['p03', 'p07', 'p10', 'p12', 'p37', 'p38', 'p39', 'p40', 'p41', 'p42', 'p43', 'p44']
+    items: ['p03', 'p07', 'p10', 'p12', 'p37', 'p38', 'p39', 'p43', 'p44']
   },
   {
     id: 'mb',
@@ -688,7 +625,7 @@ window.AA_SERVICE_CATALOGS = [
     cover: 'assets/services/mb.jpg?v=20261214',
     es: { title: 'Menu Bar', sub: 'Menú de barra' },
     en: { title: 'Menu Bar', sub: 'Bar Menus' },
-    items: ['p08', 'p45', 'p46', 'p47', 'p48', 'p49', 'p50', 'p51']
+    items: ['p08', 'p45', 'p46', 'p47', 'p49', 'p50', 'p51']
   },
   {
     id: 'pc',
