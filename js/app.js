@@ -551,11 +551,53 @@
   }
 
   function ensureFloatingCta() {
+    const CHAT_API = window.AA_CHAT_API || '';
+    const STORAGE_KEY = 'aa_chat_session_v1';
+    const TTL_MS = 8 * 60 * 60 * 1000;
     const swanSvg = '<svg class="aa-swan-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">'
       + '<path d="M40 16c0-4-3-7-6.8-7-3.3 0-5.7 2.4-5.7 5.6 0 3.7 3.4 5.9 5.5 10.6 1.8 4 .9 8.7-2.2 12.2-2.7 3-7.5 3.6-12.5 2.4-3-.7-5.8-2.3-7.5-4.3-.4 4.9 2.3 9.7 7.1 12.5 5.4 3.2 13.7 3.7 20.6 1.7 8.4-2.5 13.9-8.5 14.5-15.4.5-5.6-2.8-10.2-8.2-11.2-2.7-.5-4.8-2.7-4.8-7.1z" fill="currentColor"/>'
       + '<path d="M27.5 14.6l-3.2 1.1 2.7 1.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>'
       + '<path d="M31.5 24.5c2.2-1.2 4.8-1.2 6.8 0M34.9 24.5l-2.6 4.5M34.9 24.5l2.6 4.5" stroke="var(--aa-ribbon, #730121)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>'
       + '</svg>';
+
+    const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+    const isSensitive = (s) => /\b(?:nombre|name|llamo|soy|i am|direcci[oó]n|address|venue|hotel|boda (?:el|de)|wedding (?:on|at)|contacto|contact|whatsapp|email|correo|tel[eé]fono|phone)\b|[\w.+-]+@[\w.-]+\.[a-z]{2,}|(?:\+?\d[\d .()-]{7,}\d)/iu.test(s);
+
+    const loadSession = () => {
+      try {
+        const raw = sessionStorage.getItem(STORAGE_KEY);
+        if (!raw) return null;
+        const parsed = JSON.parse(raw);
+        if (!parsed || Date.now() - (parsed.ts || 0) > TTL_MS) return null;
+        return parsed;
+      } catch { return null; }
+    };
+    const saveSession = (chat) => {
+      try {
+        sessionStorage.setItem(STORAGE_KEY, JSON.stringify({ ...chat, ts: Date.now() }));
+      } catch {}
+    };
+
+    const lang = window.AA_SITE_LANG === 'en' ? 'en' : 'es';
+    const svcUrl = urlForPage('servicios') || (lang === 'en' ? '/en/services/' : '/servicios/');
+    const igUrl = 'https://www.instagram.com/amoreatelier.design';
+    const T = t();
+
+    const defaultGreeting = (l) => l === 'en'
+      ? "Hi! I'm Amore Atelier's virtual advisor. Ask me about our 7 stationery & signage lines, materials, recommendations, or request a quote."
+      : '¡Hola! Soy el asistente de Amore Atelier. Pregúntame sobre nuestros 7 servicios, materiales, recomendaciones o inicia una cotización.';
+
+    const defaultChips = (l) => l === 'en'
+      ? ['Services', 'Request a quote', 'Materials & setup']
+      : ['Servicios', 'Cotizar', 'Materiales e instalación'];
+
+    let chat = loadSession() || {
+      open: false,
+      quoteData: {},
+      quoteAwait: null,
+      history: [],
+      messages: [{ role: 'bot', text: defaultGreeting(lang), chips: defaultChips(lang) }]
+    };
 
     let wrap = document.getElementById('aa-floating-wrap');
     if (!wrap) {
@@ -570,18 +612,29 @@
         +     '<div id="aa-fc-title" class="aa-fc-title">Amore Atelier</div>'
         +     '<div class="aa-fc-sub"></div>'
         +   '</div>'
-        +   '<button type="button" class="aa-fc-close" aria-label="Cerrar">&times;</button>'
+        +   '<div class="aa-fc-actions-head">'
+        +     '<button type="button" class="aa-fc-reset"></button>'
+        +     '<button type="button" class="aa-fc-close" aria-label="Cerrar">&times;</button>'
+        +   '</div>'
         + '</div>'
         + '<div class="aa-fc-body">'
-        +   '<div class="aa-fc-bubble"></div>'
-        +   '<a class="aa-fc-btn aa-fc-btn--wa" target="_blank" rel="noopener">'
-        +     '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path><path d="M9.5 9.2c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4 0 .6l-.5.6c-.1.1-.1.3 0 .5.4.8 1.1 1.5 1.9 1.9.2.1.4.1.5 0l.6-.5c.2-.1.4-.1.6 0l1.7.7c.3.1.4.3.4.5v.5c0 .3 0 .5-.4.7-.6.3-1.4.4-2.2.2-1.8-.5-3.6-2.3-4.1-4.1-.2-.8-.1-1.6.2-2.2z"></path></svg>'
-        +     '<span></span>'
-        +   '</a>'
-        +   '<a class="aa-fc-btn aa-fc-btn--mail">'
-        +     '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><polyline points="3 7 12 13 21 7"></polyline></svg>'
-        +     '<span></span>'
-        +   '</a>'
+        +   '<div class="aa-fc-messages" id="aa-fc-messages" aria-live="polite"></div>'
+        +   '<form class="aa-fc-form" id="aa-fc-form">'
+        +     '<input type="text" class="aa-fc-input" id="aa-fc-input" maxlength="500" autocomplete="off" />'
+        +     '<button type="submit" class="aa-fc-send" id="aa-fc-send">'
+        +       '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>'
+        +     '</button>'
+        +   '</form>'
+        +   '<div class="aa-fc-human">'
+        +     '<a class="aa-fc-btn aa-fc-btn--wa" target="_blank" rel="noopener">'
+        +       '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>'
+        +       '<span></span>'
+        +     '</a>'
+        +     '<a class="aa-fc-btn aa-fc-btn--mail">'
+        +       '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><polyline points="3 7 12 13 21 7"></polyline></svg>'
+        +       '<span></span>'
+        +     '</a>'
+        +   '</div>'
         + '</div>'
         + '</div>'
         + '<button type="button" id="aa-floating-cta" class="aa-floating-cta" aria-expanded="false" aria-controls="aa-floating-card">'
@@ -592,40 +645,256 @@
       const btn = document.getElementById('aa-floating-cta');
       const card = document.getElementById('aa-floating-card');
       const closeBtn = wrap.querySelector('.aa-fc-close');
+      const resetBtn = wrap.querySelector('.aa-fc-reset');
+      const form = document.getElementById('aa-fc-form');
+      const input = document.getElementById('aa-fc-input');
+      const sendBtn = document.getElementById('aa-fc-send');
+      const msgBox = document.getElementById('aa-fc-messages');
+
       const setOpen = (open) => {
+        chat.open = open;
+        saveSession(chat);
         btn.setAttribute('aria-expanded', open ? 'true' : 'false');
         if (open) {
           card.hidden = false;
-          requestAnimationFrame(() => card.classList.add('is-open'));
+          requestAnimationFrame(() => {
+            card.classList.add('is-open');
+            msgBox.scrollTop = msgBox.scrollHeight;
+          });
         } else {
           card.classList.remove('is-open');
           setTimeout(() => { if (!card.classList.contains('is-open')) card.hidden = true; }, 220);
         }
       };
+
+      const renderMessages = (typing = false) => {
+        msgBox.innerHTML = '';
+        chat.messages.forEach((m) => {
+          const item = document.createElement('div');
+          item.className = 'aa-fc-msg ' + (m.role === 'user' ? 'aa-fc-msg--user' : 'aa-fc-msg--bot');
+          const bub = document.createElement('div');
+          bub.className = 'aa-fc-bubble';
+          bub.textContent = m.text;
+          item.appendChild(bub);
+
+          if (Array.isArray(m.links) && m.links.length) {
+            const linksEl = document.createElement('div');
+            linksEl.className = 'aa-fc-links';
+            m.links.forEach((lk) => {
+              const a = document.createElement('a');
+              a.className = 'aa-fc-link';
+              a.href = lk.url;
+              if (lk.url.startsWith('http')) { a.target = '_blank'; a.rel = 'noopener'; }
+              a.textContent = lk.label;
+              linksEl.appendChild(a);
+            });
+            item.appendChild(linksEl);
+          }
+
+          if (Array.isArray(m.chips) && m.chips.length) {
+            const chipsEl = document.createElement('div');
+            chipsEl.className = 'aa-fc-chips';
+            m.chips.forEach((ch) => {
+              const cb = document.createElement('button');
+              cb.type = 'button';
+              cb.className = 'aa-fc-chip';
+              cb.textContent = ch;
+              cb.addEventListener('click', (e) => { e.stopPropagation(); handleUserText(ch); });
+              chipsEl.appendChild(cb);
+            });
+            item.appendChild(chipsEl);
+          }
+          msgBox.appendChild(item);
+        });
+
+        if (typing) {
+          const tp = document.createElement('div');
+          tp.className = 'aa-fc-msg aa-fc-msg--bot';
+          tp.innerHTML = '<div class="aa-fc-bubble aa-fc-typing" aria-label="Escribiendo"><span></span><span></span><span></span></div>';
+          msgBox.appendChild(tp);
+        }
+        msgBox.scrollTop = msgBox.scrollHeight;
+      };
+
+      const buildQuoteReply = (text, l) => {
+        const TR = (es, en) => (l === 'en' ? en : es);
+        const fields = [
+          ['role', '¿Eres parte de la pareja o wedding planner?', 'Are you part of the couple or a wedding planner?'],
+          ['date', '¿Qué fecha tienes en mente para la boda?', 'What wedding date do you have in mind?'],
+          ['venue', '¿En qué venue o zona será (Los Cabos / La Paz)?', 'Which venue or area will it be in (Los Cabos / La Paz)?'],
+          ['guests', '¿Cuántos invitados aproximadamente?', 'Approximately how many guests?'],
+          ['services', '¿Qué piezas te interesan?', 'Which pieces are you interested in?'],
+          ['style', '¿Tienes una estética o colores en mente? (Puedes escribir "Omitir")', 'Do you have a style or colors in mind? (Or type "Skip")']
+        ];
+        const summary = (d) => fields.map(([k]) => [k, { role: TR('Soy', 'I am'), date: TR('Fecha', 'Date'), venue: 'Venue', guests: TR('Invitados', 'Guests'), services: TR('Piezas', 'Pieces'), style: TR('Estilo', 'Style') }[k]]).filter(([k]) => d[k]).map(([k, lbl]) => lbl + ': ' + d[k]).join('\n');
+        const nextField = () => {
+          const f = fields.find(([k]) => !chat.quoteData[k]);
+          if (!f) {
+            chat.quoteAwait = null;
+            const sum = summary(chat.quoteData);
+            const waLink = waHref(TR('Hola, Amore Atelier. 🤍\n\nMe gustaría cotizar:\n', 'Hello, Amore Atelier. 🤍\n\nI would like a quote:\n') + sum);
+            const mailLink = 'mailto:ventas@amoreatelierdesign.com?subject=' + encodeURIComponent(TR('Cotización — Amore Atelier', 'Quote — Amore Atelier')) + '&body=' + encodeURIComponent(sum);
+            return {
+              text: TR('¡Perfecto! Aquí tienes tu resumen listo para enviar a nuestro equipo por WhatsApp o correo:', 'Perfect! Here is your summary ready to send to our team via WhatsApp or email:') + '\n\n' + sum,
+              links: [
+                { label: TR('Enviar por WhatsApp', 'Send on WhatsApp'), url: waLink },
+                { label: TR('Enviar por correo', 'Send an email'), url: mailLink }
+              ]
+            };
+          }
+          chat.quoteAwait = f[0];
+          const choices = f[0] === 'role'
+            ? [TR('Soy parte de la pareja', 'Couple'), 'Wedding planner']
+            : f[0] === 'services'
+              ? (window.AA_SERVICE_CATALOGS || []).map((s) => (s[l] || s.es).title)
+              : undefined;
+          return { text: TR(f[1], f[2]), chips: choices };
+        };
+
+        const q = norm(text);
+        if (/^(cancelar|cancel|reiniciar|reset)$/.test(q)) {
+          chat.quoteData = {};
+          chat.quoteAwait = null;
+          return { text: TR('Borrador reiniciado. ¿En qué más te puedo ayudar?', 'Draft cleared. How else can I help?') };
+        }
+        if (chat.quoteAwait) {
+          if (text.length > 180) return { text: TR('¿Puedes resumir ese dato un poco?', 'Could you keep that detail a bit shorter?') };
+          chat.quoteData[chat.quoteAwait] = /^(omitir|skip|no se|not sure|pending)$/.test(q) ? TR('Por definir', 'To be decided') : text;
+          return nextField();
+        }
+        chat.quoteData = {};
+        const nf = nextField();
+        return {
+          text: TR('Cada cotización es personalizada. Te hago unas preguntas rápidas para armar tu resumen: ', 'Every quote is custom. Let me ask a few quick questions to build your summary: ') + nf.text,
+          chips: nf.chips
+        };
+      };
+
+      const deterministicReply = (text, l) => {
+        const TR = (es, en) => (l === 'en' ? en : es);
+        const q = norm(text);
+        const cats = window.AA_SERVICE_CATALOGS || [];
+        const listNames = cats.map((s) => (s[l] || s.es).title).join(' · ');
+        const svcLink = { label: TR('Ver galería de servicios', 'View services gallery'), url: (l === 'en' ? '/en/services/' : '/servicios/') };
+        const igLink = { label: 'Instagram · @amoreatelier.design', url: igUrl };
+
+        if (chat.quoteAwait || /\b(cotiz|quote|presupuesto|precio|pricing|cost|cuanto)/.test(q)) {
+          return buildQuoteReply(text, l);
+        }
+        if (/instagram|portafolio|portfolio|ejemplos|examples|fotos|photos/.test(q)) {
+          return { text: TR('Puedes explorar nuestras 7 líneas en la galería de servicios y ver más inspiraciones en Instagram.', 'You can explore our 7 lines in the services gallery and see more inspiration on Instagram.'), links: [svcLink, igLink] };
+        }
+        if (/material|instal|entreg|montaje|delivery|setup|cobertura|coverage|la paz|los cabos/.test(q)) {
+          return { text: TR('Trabajamos acrílico, espejo, madera, lino, piedra natural y papel artesanal. Entregamos e instalamos en el venue en Los Cabos y La Paz.', 'We work with acrylic, mirror, wood, linen, natural stone, and handmade paper. We deliver and install at venues in Los Cabos and La Paz.'), links: [svcLink] };
+        }
+        if (/servici|services|catalog|catalogo|piezas|stationery|papeleria/.test(q)) {
+          return { text: TR('Nuestras 7 líneas personalizadas para tu boda son:', 'Our 7 custom lines for your wedding day are:') + '\n\n' + listNames, links: [svcLink] };
+        }
+        return { text: TR('Puedo orientarte sobre nuestros 7 servicios, materiales, recomendaciones de diseño o ayudarte a preparar tu cotización.', 'I can guide you through our 7 services, materials, design ideas, or help prepare your quote.'), links: [svcLink, igLink] };
+      };
+
+      const handleUserText = async (rawText) => {
+        const text = String(rawText || '').trim();
+        if (!text || sendBtn.disabled) return;
+        const curLang = window.AA_SITE_LANG === 'en' ? 'en' : 'es';
+        input.value = '';
+        sendBtn.disabled = true;
+        chat.messages.push({ role: 'user', text });
+        saveSession(chat);
+        renderMessages(true);
+
+        const started = Date.now();
+        let reply = null;
+        const q = norm(text);
+        const useLocalQuote = Boolean(chat.quoteAwait) || /\b(cotiz|quote|presupuesto|precio|pricing|cost|cuanto)/.test(q);
+
+        if (!useLocalQuote && CHAT_API && !isSensitive(text) && !chat.history.some((m) => isSensitive(m.text))) {
+          try {
+            const res = await fetch(CHAT_API, {
+              method: 'POST',
+              headers: { 'content-type': 'application/json' },
+              body: JSON.stringify({ locale: curLang, message: text, history: chat.history.slice(-6) })
+            });
+            if (res.ok) {
+              const data = await res.json();
+              if (data && typeof data.text === 'string' && data.text.trim()) {
+                const links = [];
+                if (/servic|galer|cat[aá]log|material|welcome|seating|men[uú]|place|favor|esencial|design|diseñ/i.test(data.text + ' ' + text)) {
+                  links.push({ label: curLang === 'en' ? 'View services gallery' : 'Ver galería de servicios', url: (curLang === 'en' ? '/en/services/' : '/servicios/') });
+                }
+                if (/instagram|foto|photo|ejempl|inspir/i.test(data.text + ' ' + text)) {
+                  links.push({ label: 'Instagram · @amoreatelier.design', url: igUrl });
+                }
+                reply = { text: data.text.trim(), links };
+                chat.history = [...chat.history.slice(-4), { role: 'user', text }, { role: 'assistant', text: reply.text }];
+              }
+            }
+          } catch {}
+        }
+
+        if (!reply) {
+          reply = deterministicReply(text, curLang);
+        }
+
+        const elapsed = Date.now() - started;
+        const minDelay = 520;
+        if (elapsed < minDelay) await new Promise((r) => setTimeout(r, minDelay - elapsed));
+
+        chat.messages.push({ role: 'bot', ...reply });
+        if (chat.messages.length > 30) chat.messages = chat.messages.slice(-30);
+        saveSession(chat);
+        sendBtn.disabled = false;
+        renderMessages(false);
+        input.focus();
+      };
+
       btn.addEventListener('click', (e) => {
         e.stopPropagation();
         setOpen(card.hidden || !card.classList.contains('is-open'));
       });
       closeBtn.addEventListener('click', () => setOpen(false));
+      resetBtn.addEventListener('click', () => {
+        const curLang = window.AA_SITE_LANG === 'en' ? 'en' : 'es';
+        chat = {
+          open: true,
+          quoteData: {},
+          quoteAwait: null,
+          history: [],
+          messages: [{ role: 'bot', text: defaultGreeting(curLang), chips: defaultChips(curLang) }]
+        };
+        saveSession(chat);
+        renderMessages(false);
+      });
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        handleUserText(input.value);
+      });
       document.addEventListener('click', (e) => {
         if (!wrap.contains(e.target) && !card.hidden) setOpen(false);
       });
       document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape' && !card.hidden) setOpen(false);
       });
+
+      renderMessages(false);
+      if (chat.open) setOpen(true);
     }
-    const T = t();
+
     const btn = document.getElementById('aa-floating-cta');
     btn.setAttribute('aria-label', T.floatingCta);
     btn.setAttribute('title', T.floatingCta);
     wrap.querySelector('.aa-fc-close').setAttribute('aria-label', window.AA_SITE_LANG === 'en' ? 'Close' : 'Cerrar');
+    wrap.querySelector('.aa-fc-reset').textContent = window.AA_SITE_LANG === 'en' ? 'New' : 'Nuevo';
     wrap.querySelector('.aa-fc-sub').textContent = T.floatingSub;
-    wrap.querySelector('.aa-fc-bubble').textContent = T.floatingMsg;
+    const inp = document.getElementById('aa-fc-input');
+    if (inp) inp.placeholder = window.AA_SITE_LANG === 'en' ? 'Write your question…' : 'Escribe tu consulta…';
+    const snd = document.getElementById('aa-fc-send');
+    if (snd) snd.setAttribute('aria-label', window.AA_SITE_LANG === 'en' ? 'Send' : 'Enviar');
     const waBtn = wrap.querySelector('.aa-fc-btn--wa');
-    waBtn.querySelector('span').textContent = T.floatingWa;
+    waBtn.querySelector('span').textContent = 'WhatsApp';
     waBtn.href = waHref(T.floatingInquiryMsg || T.waPrefill);
     const mailBtn = wrap.querySelector('.aa-fc-btn--mail');
-    mailBtn.querySelector('span').textContent = T.floatingEmail;
+    mailBtn.querySelector('span').textContent = window.AA_SITE_LANG === 'en' ? 'Email' : 'Correo';
     mailBtn.href = 'mailto:ventas@amoreatelierdesign.com?subject=' + encodeURIComponent(T.floatingEmailSubj || 'Amore Atelier') + '&body=' + encodeURIComponent(T.floatingInquiryMsg || '');
   }
 

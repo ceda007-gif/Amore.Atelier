@@ -239,6 +239,72 @@ html.aa-is-leaving #aa-app{opacity:0;transform:translateY(-4px);pointer-events:n
 .aa-gallery-title{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:22px;line-height:1.2;color:var(--burg)}
 .aa-gallery-event{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-text)}
 @media(max-width:960px){.aa-gallery{grid-template-columns:repeat(2,1fr)}}
+
+.aa-fc-actions-head{display:flex;align-items:center;gap:4px}
+.aa-fc-reset{
+  background:none;border:0;color:rgba(250,244,236,.8);cursor:pointer;
+  font-family:'Jost',system-ui,sans-serif;font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+  padding:4px 7px;border-radius:6px;transition:color .2s var(--ease),background .2s var(--ease);
+}
+.aa-fc-reset:hover,.aa-fc-reset:focus-visible{color:#FAF4EC;background:rgba(250,244,236,.12)}
+.aa-fc-body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:10px}
+.aa-fc-messages{
+  display:flex;flex-direction:column;gap:8px;
+  max-height:255px;min-height:140px;overflow-y:auto;padding-right:2px;
+  scroll-behavior:smooth;
+}
+.aa-fc-msg{display:flex;flex-direction:column;gap:6px;max-width:92%}
+.aa-fc-msg--bot{align-self:flex-start}
+.aa-fc-msg--user{align-self:flex-end;align-items:flex-end}
+.aa-fc-msg--user .aa-fc-bubble{
+  background:var(--burg);color:#FAF4EC;border-radius:14px 14px 4px 14px;
+  font-family:'Jost',system-ui,sans-serif;font-size:13.5px;line-height:1.45;
+}
+.aa-fc-bubble{white-space:pre-line;word-break:break-word}
+.aa-fc-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.aa-fc-chip{
+  background:#FFFFFF;color:var(--burg);border:1px solid rgba(56,5,13,.22);
+  border-radius:999px;padding:5px 11px;cursor:pointer;
+  font-family:'Jost',system-ui,sans-serif;font-size:11.5px;letter-spacing:.03em;
+  transition:background .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease);
+}
+.aa-fc-chip:hover,.aa-fc-chip:focus-visible{background:var(--burg);color:#FAF4EC;border-color:var(--burg)}
+.aa-fc-links{display:flex;flex-wrap:wrap;gap:6px}
+.aa-fc-link{
+  display:inline-flex;align-items:center;gap:4px;text-decoration:none;
+  background:rgba(56,5,13,.07);color:var(--burg);border:1px solid rgba(56,5,13,.16);
+  border-radius:999px;padding:5px 11px;font-family:'Jost',system-ui,sans-serif;font-size:11.5px;
+  transition:background .2s var(--ease);
+}
+.aa-fc-link:hover,.aa-fc-link:focus-visible{background:rgba(56,5,13,.14)}
+.aa-fc-typing{display:inline-flex;align-items:center;gap:4px;padding:10px 14px;width:fit-content}
+.aa-fc-typing span{
+  width:6px;height:6px;border-radius:50%;background:var(--burg);opacity:.35;
+  animation:aaDotPulse 1.1s infinite ease-in-out;
+}
+.aa-fc-typing span:nth-child(2){animation-delay:.18s}
+.aa-fc-typing span:nth-child(3){animation-delay:.36s}
+@keyframes aaDotPulse{0%,80%,100%{opacity:.28;transform:translateY(0)}40%{opacity:.95;transform:translateY(-2px)}}
+.aa-fc-form{display:flex;align-items:center;gap:6px}
+.aa-fc-input{
+  flex:1;min-width:0;border:1px solid rgba(56,5,13,.22);border-radius:999px;
+  background:#FFFFFF;color:var(--ink);padding:9px 14px;
+  font-family:'Jost',system-ui,sans-serif;font-size:13.5px;outline:none;
+}
+.aa-fc-input:focus{border-color:var(--burg)}
+.aa-fc-send{
+  width:36px;height:36px;border-radius:50%;border:0;flex-shrink:0;cursor:pointer;
+  background:var(--burg);color:#FAF4EC;display:grid;place-items:center;
+  transition:background .2s var(--ease),transform .2s var(--ease);
+}
+.aa-fc-send:hover,.aa-fc-send:focus-visible{background:var(--burg-deep,#250308);transform:scale(1.04)}
+.aa-fc-send:disabled{opacity:.5;cursor:not-allowed;transform:none}
+.aa-fc-human{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding-top:2px}
+.aa-fc-human .aa-fc-btn{padding:8px 10px;font-size:14.5px;gap:6px}
+@media(prefers-reduced-motion:reduce){
+  .aa-fc-typing span{animation:none;opacity:.6}
+}
+
 @media(max-width:600px){.aa-gallery{grid-template-columns:1fr}}
 
 /* ============================================================
@@ -249,6 +315,8 @@ html.aa-is-leaving #aa-app{opacity:0;transform:translateY(-4px);pointer-events:n
 .aa-contact-grid > div:first-child p{font-size:16.5px;line-height:1.75;color:var(--ink);opacity:.85;margin:22px 0 34px;max-width:440px}
 .aa-wa-card{display:flex;align-items:center;gap:14px;background:var(--burg);color:var(--bg);text-decoration:none;padding:20px 24px;border-radius:4px;margin-bottom:16px;transition:background .3s ease}
 .aa-wa-card:hover{background:var(--burg2)}
+.aa-mail-card{background:transparent;color:var(--burg);border:1px solid var(--burg)}
+.aa-mail-card:hover{background:rgba(56,5,13,.06);color:var(--burg)}
 .aa-wa-card .aa-dot{width:9px;height:9px;box-shadow:0 0 0 4px rgba(123,216,143,.25)}
 .aa-wa-card .aa-wa-label{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.7}
 .aa-wa-card .aa-wa-number{font-family:'Cormorant Garamond',serif;font-size:24px}
