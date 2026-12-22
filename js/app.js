@@ -551,7 +551,7 @@
   }
 
   function ensureFloatingCta() {
-    const CHAT_API = window.AA_CHAT_API || '';
+    const CHAT_API = window.AA_CHAT_API || 'https://webnova-chatbot-hoteles.ceda007.workers.dev/public-amore/chat';
     const STORAGE_KEY = 'aa_chat_session_v1';
     const TTL_MS = 8 * 60 * 60 * 1000;
     const swanSvg = '<svg class="aa-swan-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">'
