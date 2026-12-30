@@ -555,554 +555,6 @@
     const STORAGE_KEY = 'aa_chat_session_v3';
     const TTL_MS = 8 * 60 * 60 * 1000;
     const MIN_TYPING_MS = 2000;
-    const AMORE_DATA = {"business":"Amore Atelier","sources":["https://amoreatelierdesign.com/","https://amoreatelierdesign.com/servicios/","https://amoreatelierdesign.com/en/services/","https://amoreatelierdesign.com/llms.txt","https://www.instagram.com/amoreatelier.design"],"links":{"es":"/servicios/","en":"/en/services/","instagram":"https://www.instagram.com/amoreatelier.design","whatsapp":"https://wa.me/526243552989","email":"mailto:ventas@amoreatelierdesign.com"},"services":[{"id":"welcome","es":"Letreros de bienvenida","en":"Welcome signs","materialsListEs":["Acrílico (arco, medio arco o vertical)","Lino (en estructura, colgante o sobre caballete)","Espejo en arco","Madera o tablero textura piedra","Papel artesanal"],"materialsListEn":["Acrylic (arch, half-arch, or tall)","Linen (framed, hanging, or on an easel)","Arched mirror","Wood or stone-textured board","Handmade paper"],"materialsEs":"acrílico, lino, espejo, madera, tablero textura piedra y papel artesanal","materialsEn":"acrylic, linen, mirror, wood, stone-textured board, and handmade paper","recommendationEs":"Al aire libre o en playa funcionan muy bien el lino en estructura o el acrílico en medio arco; para terraza o noche, el espejo en arco o lino entre velas.","recommendationEn":"Outdoors or by the beach, framed linen or half-arch acrylic work beautifully; for evening terraces, an arched mirror or candlelit linen stands out.","complements":["seating","essentials"],"photos":[{"mat":"acrilico","url":"https://amoreatelierdesign.com/assets/portfolio/08-lisa-mike-letrero-arco.webp","es":"Letrero medio arco con agaves","en":"Half-arch welcome sign among agaves"},{"mat":"espejo","url":"https://amoreatelierdesign.com/assets/catalog/ws/ws-08-welcome-9.webp","es":"Letrero de espejo en arco para jardín","en":"Arched mirror welcome sign on lawn"},{"mat":"lino","url":"https://amoreatelierdesign.com/assets/portfolio/01-heloise-maxime-letrero-lino.webp","es":"Letrero de bienvenida en lino","en":"Linen welcome sign on wooden frame"},{"mat":"lino","url":"https://amoreatelierdesign.com/assets/catalog/ws/ws-02-welcome-1.webp","es":"Letrero en lino blanco bajo árbol con velas","en":"White linen welcome sign with candles"},{"mat":"piedra","url":"https://amoreatelierdesign.com/assets/catalog/ws/ws-03-welcome-2.webp","es":"Letrero textura piedra con drapeado marfil","en":"Stone-textured welcome sign with draping"}],"match":"bienvenida|welcome|letreros?|welcome sign|entrada"},{"id":"seating","es":"Asignación de asientos","en":"Seating charts","materialsListEs":["Acrílico (arco sencillo, doble o triple)","Espejo","Tríptico o paneles en madera","Marco con azulejos talavera personalizados","Tarjetas individuales en portatarjetas de madera"],"materialsListEn":["Acrylic (single, double, or triple arch)","Mirror","Triptych or wood panels","Framed custom talavera tiles","Individual escort cards on wooden holders"],"materialsEs":"acrílico, espejo, madera, azulejos talavera y papel fino","materialsEn":"acrylic, mirror, wood, talavera tiles, and fine paper","recommendationEs":"Para un punto focal limpio, un doble o triple arco luce increíble; para un guiño local en Los Cabos o La Paz, los azulejos talavera funcionan además como recuerdo.","recommendationEn":"For a clean focal point, a double or triple arch works wonderfully; for a local Baja touch, custom talavera tiles double as keepsakes.","complements":["place","welcome"],"photos":[{"mat":"acrilico","url":"https://amoreatelierdesign.com/assets/catalog/sc/sc-02-seating-2.webp","es":"Seating chart doble arco en acrílico y beige","en":"Double-arch acrylic and beige seating chart"},{"mat":"talavera","url":"https://amoreatelierdesign.com/assets/catalog/sc/sc-05-seating-5.webp","es":"Seating chart enmarcado con azulejos talavera","en":"Framed seating chart with talavera tiles"},{"mat":"madera","url":"https://amoreatelierdesign.com/assets/portfolio/04-heloise-maxime-place-cards.webp","es":"Tarjetas de asignación en portatarjetas de madera","en":"Escort cards on wooden holders"}],"match":"seating|asientos|asignacion|acomodo de mesa|plano de mesa|escort"},{"id":"menus","es":"Menús de mesa","en":"Dinner menus","materialsListEs":["Papel algodón o papeles seleccionados","Papel artesanal","Acabados con lazo de organza","Bordes festoneados o detalle en madera grabada"],"materialsListEn":["Cotton or fine selected papers","Handmade paper","Sheer organza ribbon accents","Scalloped edges or engraved wood tags"],"materialsEs":"papeles seleccionados, papel algodón/artesanal, lazo de organza y detalles en madera","materialsEn":"fine papers, cotton/handmade paper, organza ribbon, and engraved wood tags","recommendationEs":"Coordinar la textura del papel y la silueta con la servilleta y las tarjetas de nombres hace que cada lugar en la mesa se vea impecable.","recommendationEn":"Matching the paper texture and silhouette to your napkin and place cards makes every setting feel intentional.","complements":["place","bar"],"photos":[{"mat":"organza","url":"https://amoreatelierdesign.com/assets/portfolio/02-heloise-maxime-menu-organza.webp","es":"Menú con lazo de organza","en":"Menu with sheer organza ribbon"},{"mat":"madera","url":"https://amoreatelierdesign.com/assets/catalog/m/m-08-men-8.webp","es":"Menú festoneado con detalle de madera grabada","en":"Scalloped-edge menu with engraved wood tag"},{"mat":"papel","url":"https://amoreatelierdesign.com/assets/portfolio/07-lisa-mike-menu-floral.webp","es":"Menú floral en papel algodón","en":"Floral menu on cotton paper"}],"match":"menus?|minuta|dinner menu|papeleria de mesa"},{"id":"bar","es":"Menús de barra","en":"Bar menus","materialsListEs":["Acrílico (recto o medio arco con ilustraciones)","Lino colgante ilustrado","Marco dorado con papel fino","Piedra travertino natural"],"materialsListEn":["Acrylic (straight or half-arch with illustrations)","Illustrated hanging linen","Gold frame with fine paper","Natural travertine stone"],"materialsEs":"acrílico, lino, marco dorado y piedra travertino natural","materialsEn":"acrylic, linen, gold frame, and natural travertine stone","recommendationEs":"El lino ilustrado o la piedra travertino aportan muchísima textura; además podemos ilustrar tus cócteles insignia o mascotas.","recommendationEn":"Illustrated linen or natural travertine stone add rich texture, and we can include custom watercolor cocktails or pet portraits.","complements":["menus","essentials"],"photos":[{"mat":"travertino","url":"https://amoreatelierdesign.com/assets/catalog/mb/mb-07-bar-7.webp","es":"Letrero The Bar en piedra travertino natural","en":"Natural travertine stone bar menu"},{"mat":"acrilico","url":"https://amoreatelierdesign.com/assets/catalog/mb/mb-03-bar-3-jpeg.webp","es":"Menú de barra medio arco con cócteles ilustrados","en":"Half-arch bar menu with illustrated cocktails"},{"mat":"lino","url":"https://amoreatelierdesign.com/assets/portfolio/03-heloise-maxime-the-bar-lino.webp","es":"Letrero The Bar en lino ilustrado","en":"Illustrated linen bar sign"},{"mat":"marco","url":"https://amoreatelierdesign.com/assets/catalog/mb/mb-01-bar-1.webp","es":"Menú de barra ilustrado en marco dorado","en":"Illustrated bar menu in gold frame"}],"match":"barra|bar menu|coctel|cocktail"},{"id":"place","es":"Tarjetas de nombres y números de mesa","en":"Place cards and table numbers","materialsListEs":["Papel fino o papel algodón","Portatarjetas de madera","Azulejos talavera personalizados"],"materialsListEn":["Fine or cotton paper","Wooden card holders","Custom talavera tiles"],"materialsEs":"papel fino, portatarjetas de madera y azulejos talavera","materialsEn":"fine paper, wooden holders, and talavera tiles","recommendationEs":"Mantener la misma tipografía de tus menús en las tarjetas de nombres y números de mesa unifica toda la recepción.","recommendationEn":"Echoing your menu typography across place cards and table numbers unifies the entire reception.","complements":["menus","seating"],"photos":[{"mat":"madera","url":"https://amoreatelierdesign.com/assets/portfolio/04-heloise-maxime-place-cards.webp","es":"Tarjetas de mesa en portatarjetas de madera","en":"Place cards on wooden holders"},{"mat":"talavera","url":"https://amoreatelierdesign.com/assets/portfolio/09-ja-talavera-etiqueta.webp","es":"Etiqueta de nombre con detalle talavera","en":"Place card with talavera accent"}],"match":"place cards?|tarjetas?.*nombre|numeros?.*mesa|table numbers?"},{"id":"favors","es":"Recuerdos de boda","en":"Wedding favors","materialsListEs":["Azulejos talavera pintados con lazo","Tarjetas QR en papel fino para compartir fotos","Estaciones de libro de firmas con señalética"],"materialsListEn":["Hand-styled talavera tiles with ribbon","Fine-paper QR photo-sharing cards","Guest book signage stations"],"materialsEs":"azulejos talavera, papel fino y señalética coordinada","materialsEn":"talavera tiles, fine paper, and coordinated signage","recommendationEs":"Un azulejo talavera con el nombre de cada invitado cumple doble función: recuerdo y tarjeta de lugar.","recommendationEn":"A personalized talavera tile works seamlessly as both a favor and a guest place card.","complements":["seating","essentials"],"photos":[{"mat":"talavera","url":"https://amoreatelierdesign.com/assets/catalog/wf/wf-02-recuerdo-1.webp","es":"Azulejo talavera con lazo azul marino y ojo turco","en":"Talavera tile favor with navy ribbon"},{"mat":"papel","url":"https://amoreatelierdesign.com/assets/catalog/wf/wf-01-recuerdo-2.webp","es":"Tarjeta Capture the Love con código QR","en":"Capture the Love QR table card"}],"match":"recuerdos?|favors?|azulejo|talavera|guest book|libro de firmas|tarjeta qr"},{"id":"essentials","es":"Esenciales de boda y señalética","en":"Wedding essentials and signage","materialsListEs":["Libros de votos en papel fino o artesanal","Programas de ceremonia y abanicos impresos","Letrero de ceremonia desconectada en madera o acrílico","Señalética direccional en madera, acrílico o lino"],"materialsListEn":["Vow books in fine or handmade paper","Ceremony programs and printed fans","Unplugged ceremony signs in wood or acrylic","Directional signage in wood, acrylic, or linen"],"materialsEs":"papel fino, papel artesanal, madera, acrílico y lino","materialsEn":"fine paper, handmade paper, wood, acrylic, and linen","recommendationEs":"Un letrero de ceremonia desconectada sobre caballete de madera y los libros de votos a juego enmarcan la ceremonia con sutileza.","recommendationEn":"An unplugged ceremony sign on a wooden easel paired with matching vow books frames the ceremony gracefully.","complements":["welcome","bar"],"photos":[{"mat":"madera","url":"https://amoreatelierdesign.com/assets/portfolio/06-lisa-mike-unplugged-ceremony.webp","es":"Letrero de ceremonia desconectada en caballete","en":"Unplugged ceremony sign on wooden easel"},{"mat":"papel","url":"https://amoreatelierdesign.com/assets/portfolio/05-lisa-mike-programas-ceremonia.webp","es":"Programas de ceremonia en papel fino","en":"Ceremony programs on fine paper"}],"match":"esencial|essentials|senal|signage|programa|votos|vow|direccional|unplugged|abanico"}],"facts":["Estudio de papelería y señalética personalizada para bodas y eventos en Los Cabos, BCS (Dariana y Aldo).","Entrega e instalación directa en hoteles, villas y venues de Los Cabos (Cabo San Lucas y San José del Cabo) y La Paz.","Proceso: diseño personalizado, mockups digitales para aprobación previa, producción y montaje en el venue.","Tiempos según piezas y cantidades; pedidos urgentes sujetos a disponibilidad.","Atención a parejas, wedding planners y organizadores de eventos.","Cotizaciones 100% personalizadas (sin precios fijos publicados).","No incluye invitaciones previas, save the dates, renta de mobiliario ni envíos fuera de Los Cabos y La Paz.","Contacto directo: WhatsApp (https://wa.me/526243552989), ventas@amoreatelierdesign.com e Instagram @amoreatelier.design."]};
-    const createAmoreEngine = function createAmoreEngine(a, lang = 'es') {
-  const T = (es, en) => (lang === 'es' ? es : en);
-  const norm = (s) =>
-    String(s || '')
-      .normalize('NFD')
-      .replace(/[\u0300-\u036f]/g, '')
-      .toLowerCase()
-      .trim();
-
-  const fields = [
-    ['role', '¿Nos escribes como pareja, wedding planner u organizador de eventos?', 'Are you reaching out as a couple, wedding planner, or event organizer?'],
-    ['date', '¿Qué fecha tienes contemplada para el evento?', 'What date do you have in mind for the event?'],
-    ['venue', '¿En qué venue o zona será (Los Cabos o La Paz)?', 'Which venue or area will it be in (Los Cabos or La Paz)?'],
-    ['guests', '¿Cuántos invitados aproximados esperan?', 'Roughly how many guests are you expecting?'],
-    ['services', '¿Qué piezas te gustaría incluir en la propuesta?', 'Which pieces would you like to include in the proposal?'],
-    ['style', '¿Tienes algún material, acabado o paleta de color en mente? (Puedes escribir "Omitir")', 'Do you have a material, finish, or color palette in mind? (Or type "Skip")'],
-    ['contact', '¿Prefieres continuar tu propuesta por WhatsApp o por correo?', 'Would you prefer to continue your proposal via WhatsApp or email?']
-  ];
-
-  const links = {
-    services: () => ({ label: T('Ver galería de servicios', 'View services gallery'), url: a.links[lang] }),
-    instagram: () => ({ label: 'Instagram · @amoreatelier.design', url: a.links.instagram }),
-    whatsapp: () => ({ label: 'WhatsApp', url: a.links.whatsapp }),
-    email: () => ({ label: 'ventas@amoreatelierdesign.com', url: a.links.email })
-  };
-
-  const say = (text, extra = {}) => ({ text, ...extra });
-
-  const labels = {
-    role: T('Perfil', 'Role'),
-    date: T('Fecha', 'Date'),
-    venue: 'Venue',
-    guests: T('Invitados', 'Guests'),
-    services: T('Piezas', 'Pieces'),
-    style: T('Estilo', 'Style'),
-    contact: T('Contacto', 'Contact')
-  };
-
-  const summary = (d) =>
-    fields
-      .map(([k]) => [k, labels[k]])
-      .filter(([k]) => d[k])
-      .map(([k, l]) => `• **${l}:** ${d[k]}`)
-      .join('\n');
-
-  const MATERIAL_MAP = [
-    ['lino', /\b(lino|linen|tela|fabric)\b/, 'lino', 'linen'],
-    ['acrilico', /\b(acrilico|acrylic)\b/, 'acrílico', 'acrylic'],
-    ['espejo', /\b(espejo|mirror)\b/, 'espejo', 'mirror'],
-    ['madera', /\b(madera|wood|wooden|caballete|easel)\b/, 'madera', 'wood'],
-    ['travertino', /\b(travertino|travertine|piedra|stone)\b/, 'piedra travertino', 'travertine stone'],
-    ['talavera', /\b(talavera|azulejos?|tiles?|ceramica)\b/, 'azulejo talavera', 'talavera tile'],
-    ['organza', /\b(organza|liston|lazo|ribbon)\b/, 'lazo de organza', 'organza ribbon'],
-    ['marco', /\b(marco dorado|gold frame|enmarcado|framed)\b/, 'marco dorado', 'gold frame'],
-    ['papel', /\b(papel|paper|algodon|cotton|artesanal|handmade)\b/, 'papel artesanal', 'handmade paper']
-  ];
-
-  const COLOR_MAP = [
-    [/\b(blanco|blanca|white)\b/, 'blanco', 'white'],
-    [/\b(marfil|ivory|crema|cream|beige)\b/, 'marfil', 'ivory'],
-    [/\b(vino|borgoña|burgundy|guinda)\b/, 'vino', 'burgundy'],
-    [/\b(olivo|oliva|salvia|olive|sage|verde)\b/, 'olivo', 'olive'],
-    [/\b(dorado|gold)\b/, 'dorado', 'gold'],
-    [/\b(negro|black)\b/, 'negro', 'black'],
-    [/\b(azul|navy|marino|blue)\b/, 'azul', 'blue'],
-    [/\b(rosa|blush)\b/, 'rosa empolvado', 'blush']
-  ];
-
-  const ensureCtx = (state) => {
-    if (!state.context) state.context = {};
-    if (!state.data) state.data = {};
-    if (!state.context.suggested) state.context.suggested = {};
-    return state.context;
-  };
-
-  const matchServices = (q) => {
-    const bar = /barra|bar menu|coctel|cocktail/.test(q);
-    const ess = /votos|vow|unplugged|desconectada|programa|direccional|abanico/.test(q);
-    return a.services.filter(
-      (s) => new RegExp(s.match).test(q) && (s.id !== 'menus' || !bar) && (s.id !== 'welcome' || !ess)
-    );
-  };
-
-  const selectPhotos = (svc, matKey) => {
-    if (!svc || !Array.isArray(svc.photos) || !svc.photos.length) return [];
-    if (matKey) {
-      const byMat = svc.photos.filter((p) => p.mat === matKey);
-      if (byMat.length) return byMat.slice(0, 2);
-    }
-    return svc.photos.slice(0, 2);
-  };
-
-  const captureContext = (raw, q, ctx, data) => {
-    const guestsM = q.match(/\b(\d{2,4})\s*(?:invitados|personas|guests|pax|asistentes)\b/);
-    if (guestsM) {
-      ctx.guests = guestsM[1];
-      if (!data.guests) data.guests = guestsM[1];
-    }
-    const dateM = q.match(/\b((?:enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|january|february|march|april|may|june|july|august|september|october|november|december)(?:\s+de)?(?:\s+20\d{2})?|\d{1,2}[\/\-]\d{1,2}[\/\-]20\d{2})\b/i);
-    if (dateM && !ctx.date) {
-      ctx.date = dateM[0];
-      if (!data.date) data.date = dateM[0];
-    }
-    if (/\b(wedding planner|planner|coordinador|we are planners|para una clienta|para unos novios)\b/.test(q)) {
-      ctx.role = 'Wedding planner';
-      ctx.roleType = 'planner';
-      if (!data.role) data.role = 'Wedding planner';
-    } else if (/\b(corporativo|corporate|gala|evento privado|organizador|organizer|aniversario|cumpleanos|birthday|dinner party)\b/.test(q)) {
-      ctx.role = T('Organizador de eventos', 'Event organizer');
-      ctx.roleType = 'organizer';
-      if (!data.role) data.role = ctx.role;
-    } else if (/\b(mi boda|nuestra boda|my wedding|our wedding|nos casamos|pareja|novia|novio)\b/.test(q)) {
-      ctx.role = T('Pareja', 'Couple');
-      ctx.roleType = 'couple';
-      if (!data.role) data.role = ctx.role;
-    }
-    if (/\b(la paz|cabo san lucas|san jose del cabo|los cabos)\b/.test(q)) {
-      const vm = q.match(/\b(la paz|cabo san lucas|san jose del cabo|los cabos)\b/);
-      if (vm) {
-        ctx.venue = vm[1].replace(/\b\w/g, (c) => c.toUpperCase());
-        if (!data.venue) data.venue = ctx.venue;
-      }
-    }
-    if (/\b(playa|beach|mar|ocean)\b/.test(q)) ctx.setting = 'beach';
-    else if (/\b(jardin|garden|aire libre|outdoor)\b/.test(q)) ctx.setting = 'garden';
-    else if (/\b(terraza|terrace|salon|indoor|noche|evening)\b/.test(q)) ctx.setting = 'terrace';
-
-    // Detect explicit product or ordinal reference to lastOptions
-    const matched = matchServices(q);
-    if (matched.length) {
-      if (ctx.product && ctx.product !== matched[0].id && /\b(tambien|ademas|otro|otra|also|another|plus)\b/.test(q)) {
-        ctx.prevProduct = ctx.product;
-      }
-      ctx.product = matched[0].id;
-      ctx.material = undefined;
-    } else if (Array.isArray(ctx.lastOptions) && ctx.lastOptions.length) {
-      const ordIdx = /\b(primer[oa]?|first|1)\b/.test(q) ? 0
-        : /\b(segund[oa]?|second|2)\b/.test(q) ? 1
-        : /\b(tercer[oa]?|third|3)\b/.test(q) ? 2
-        : /\b(cuart[oa]?|fourth|4)\b/.test(q) ? 3 : -1;
-      if (ordIdx >= 0 && ctx.lastOptions[ordIdx]) {
-        const opt = ctx.lastOptions[ordIdx];
-        if (opt.type === 'service') { ctx.product = opt.id; ctx.material = undefined; }
-        if (opt.type === 'material') { ctx.material = opt.key; ctx.materialLabel = opt.label; }
-      }
-    }
-
-    // Detect material selection
-    for (const [key, rx, esLbl, enLbl] of MATERIAL_MAP) {
-      if (rx.test(q)) {
-        ctx.material = key;
-        ctx.materialLabel = T(esLbl, enLbl);
-        break;
-      }
-    }
-    // Detect color preference
-    for (const [rx, esCol, enCol] of COLOR_MAP) {
-      if (rx.test(q)) {
-        ctx.color = T(esCol, enCol);
-        break;
-      }
-    }
-  };
-
-  const eventPhrase = (ctx) => {
-    const parts = [];
-    if (ctx.guests) parts.push(T(`de ${ctx.guests} invitados`, `for ${ctx.guests} guests`));
-    if (ctx.venue) parts.push(T(`en ${ctx.venue}`, `in ${ctx.venue}`));
-    if (ctx.date) parts.push(T(`en ${ctx.date}`, `in ${ctx.date}`));
-    return parts.join(' ');
-  };
-
-  const bullets = (arr) => arr.map((x) => `• ${x}`).join('\n');
-
-  function next(state) {
-    const ctx = ensureCtx(state);
-    for (const k of ['role', 'date', 'venue', 'guests', 'style']) {
-      if (!state.data[k] && ctx[k]) state.data[k] = ctx[k];
-    }
-    if (!state.data.services && ctx.product) {
-      const svc = a.services.find((s) => s.id === ctx.product);
-      if (svc) {
-        const matSuffix = ctx.materialLabel ? ` (${ctx.materialLabel}${ctx.color ? ', ' + ctx.color : ''})` : '';
-        state.data.services = svc[lang] + matSuffix;
-      }
-    }
-    if (!state.data.style && (ctx.materialLabel || ctx.color)) {
-      state.data.style = [ctx.materialLabel, ctx.color].filter(Boolean).join(', ');
-    }
-    const f = fields.find(([k]) => !state.data[k]);
-    if (!f) {
-      state.await = 'confirm';
-      return say(
-        T(
-          'Aquí tienes el resumen de tu solicitud para revisarlo antes de enviarlo:',
-          'Here is your quote summary to review before sending:'
-        ) + '\n\n' + summary(state.data) + '\n\n' + T('¿Confirmamos este resumen o deseas ajustar algún dato?', 'Shall we confirm this summary, or would you like to adjust any detail?'),
-        { confirm: true }
-      );
-    }
-    state.await = f[0];
-    return say(T(f[1], f[2]));
-  }
-
-  function facts(text, state = {}, preCaptured = false) {
-    const ctx = ensureCtx(state);
-    const prevProduct = preCaptured ? state._prevProduct : ctx.product;
-    const prevMaterial = preCaptured ? state._prevMaterial : ctx.material;
-    const q = norm(text);
-    if (!preCaptured) captureContext(text, q, ctx, state.data);
-
-    // 1. Hard commercial restriction: unconfirmed services (no AI needed)
-    if (/invitacion|invitations?|save the date|renta de|rentals?|shipping|envio fuera|otros estados|cdmx|cancun|tulum|vallarta/.test(q)) {
-      return say(
-        T(
-          'Ese servicio no forma parte de nuestro catálogo habitual, ya que nos especializamos en piezas del día del evento con entrega y montaje en Los Cabos y La Paz. Si gustas, nuestro equipo puede revisar tu caso por WhatsApp o correo.',
-          'That isn’t part of our standard catalog since we specialize in day-of event pieces delivered and installed in Los Cabos and La Paz, though our team can gladly review your case via WhatsApp or email.'
-        )
-      );
-    }
-
-    const matched = matchServices(q);
-    const activeSvc = matched[0] || (ctx.product ? a.services.find((s) => s.id === ctx.product) : null);
-    const ep = eventPhrase(ctx);
-    const productChanged = Boolean(ctx.product && ctx.product !== prevProduct);
-    const materialChanged = Boolean(ctx.material && ctx.material !== prevMaterial);
-    const colorAsked = /\b(blanco|blanca|white|marfil|ivory|crema|vino|burgundy|olivo|dorado|gold|negro|azul|rosa|color|tono)\b/.test(q);
-    const ordinalUsed = /\b(primer[oa]?|segund[oa]?|tercer[oa]?|cuart[oa]?|first|second|third|fourth)\b/.test(q);
-
-    // 2. Explicit photo / example requests -> pertinent product + material photos
-    if (/instagram|portafolio|portfolio|ejemplos|examples|inspiracion|inspiration|fotos|photos|ver piezas|show me/.test(q)) {
-      const photos = selectPhotos(activeSvc, ctx.material);
-      const wantsIg = /instagram/.test(q);
-      const extra = photos.length
-        ? { photos, ...(wantsIg ? { links: [links.instagram()] } : {}) }
-        : { links: ctx.shownLinks ? [links.instagram()] : [links.services(), links.instagram()] };
-      if (!photos.length) ctx.shownLinks = true;
-      return say(
-        activeSvc
-          ? T(
-              `Aquí tienes referencias reales de **${activeSvc.es.toLowerCase()}**${ctx.materialLabel ? ' en **' + ctx.materialLabel + '**' : ''}${ep ? ' para tu evento ' + ep : ''}.`,
-              `Here are real examples of **${activeSvc.en.toLowerCase()}**${ctx.materialLabel ? ' in **' + ctx.materialLabel + '**' : ''}${ep ? ' for your event ' + ep : ''}.`
-            )
-          : T(
-              'Puedes explorar piezas reales de nuestras bodas y eventos en la galería de servicios o en Instagram.',
-              'You can explore real pieces from our weddings and events in the services gallery or on Instagram.'
-            ),
-        extra
-      );
-    }
-
-    // 3. Follow-up selecting/changing material, color, or ordinal on active product ("En lino me gustaría", "Mejor en acrílico", "¿Y en blanco?", "El segundo")
-    if (activeSvc && !productChanged && !matched.length && (materialChanged || colorAsked || ordinalUsed)) {
-      const matAllowed = !ctx.material || norm(activeSvc.materialsEs + ' ' + activeSvc.materialsEn).includes(norm(ctx.material));
-      const photos = matAllowed ? selectPhotos(activeSvc, ctx.material) : [];
-      if (!matAllowed) {
-        const list = bullets(T(activeSvc.materialsListEs, activeSvc.materialsListEn));
-        return say(
-          T(
-            `Para **${activeSvc.es.toLowerCase()}** los materiales que trabajamos en catálogo son:\n\n${list}\n\n¿Te gustaría alguno de estos acabados?`,
-            `For **${activeSvc.en.toLowerCase()}**, the materials we craft in our catalog are:\n\n${list}\n\nWould one of these finishes work for you?`
-          ),
-          { needsAi: true }
-        );
-      }
-      const descParts = [
-        ctx.materialLabel ? T(`en **${ctx.materialLabel}**`, `in **${ctx.materialLabel}**`) : '',
-        ctx.color ? T(`en tono **${ctx.color}**`, `in **${ctx.color}**`) : ''
-      ].filter(Boolean).join(' ');
-      return say(
-        T(
-          `Excelente elección: **${activeSvc.es.toLowerCase()}** ${descParts} luce muy elegante${ep ? ' para tu evento ' + ep : ''}. Podemos personalizar la tipografía, el formato y los detalles a tu gusto.\n\n¿Ya tienes fecha o venue definidos, o te gustaría sumar alguna otra pieza?`,
-          `Lovely choice—**${activeSvc.en.toLowerCase()}** ${descParts} looks refined${ep ? ' for your event ' + ep : ''}. We can tailor the typography, format, and details to your aesthetic.\n\nDo you already have a date or venue in mind, or would you like to add another piece?`
-        ),
-        { needsAi: true, ...(photos.length ? { photos } : {}) }
-      );
-    }
-
-    // 4. Material list or recommendation anchored to active product
-    if (/material|acabado|finish|recomienda|recommend|sugier|suggest|playa|beach|jardin|garden|terraza|terrace|minimal|elegant|romantic|boho|estilo|style|paleta|palette/.test(q)) {
-      if (activeSvc) {
-        const isRec = /recomienda|recommend|sugier|suggest|playa|beach|jardin|garden|terraza|terrace|estilo|style/.test(q);
-        if (!isRec) {
-          const mList = T(activeSvc.materialsListEs, activeSvc.materialsListEn);
-          ctx.lastOptions = mList.map((label) => {
-            const found = MATERIAL_MAP.find(([, rx]) => rx.test(norm(label)));
-            return { type: 'material', key: found ? found[0] : 'papel', label };
-          });
-          return say(
-            T(
-              `Para **${activeSvc.es.toLowerCase()}** trabajamos estos materiales y formatos:\n\n${bullets(mList)}\n\n¿Alguno va más con la idea de tu evento?`,
-              `For **${activeSvc.en.toLowerCase()}**, we work with these materials and formats:\n\n${bullets(mList)}\n\nDoes one of these fit your event aesthetic?`
-            ),
-            { needsAi: true }
-          );
-        }
-        const core = T(activeSvc.recommendationEs, activeSvc.recommendationEn);
-        const prefix = ep ? T(`Para un evento ${ep}, `, `For an event ${ep}, `) : '';
-        const body = prefix ? prefix + core.charAt(0).toLowerCase() + core.slice(1) : core;
-        let compHint = '';
-        const compId = activeSvc.complements && activeSvc.complements[0];
-        if (compId && !ctx.suggested[activeSvc.id]) {
-          const compSvc = a.services.find((s) => s.id === compId);
-          if (compSvc) {
-            ctx.suggested[activeSvc.id] = true;
-            compHint = ' ' + T(
-              `Si buscas continuidad visual, suele integrarse muy bien con **${compSvc.es.toLowerCase()}**.`,
-              `For visual continuity, it pairs nicely with **${compSvc.en.toLowerCase()}**.`
-            );
-          }
-        }
-        return say(body + compHint, { needsAi: true });
-      }
-      return say(
-        T(
-          'Trabajamos materiales como:\n\n• Acrílico y espejo\n• Madera y piedra travertino natural\n• Lino y lazos de organza\n• Papel algodón, papel artesanal y azulejos talavera\n\n¿Para qué pieza te gustaría ver opciones?',
-          'We work with materials such as:\n\n• Acrylic and mirror\n• Wood and natural travertine stone\n• Linen and sheer organza ribbons\n• Cotton paper, handmade paper, and talavera tiles\n\nWhich piece are you exploring options for?'
-        ),
-        { needsAi: true }
-      );
-    }
-
-    // 5. Delivery, setup & coverage
-    if (/instal|entreg|montaje|delivery|setup|cobertura|coverage|la paz|cabo san lucas|san jose|donde estan|ubicacion|location/.test(q) && !matched.length) {
-      const roleNote =
-        ctx.roleType === 'planner'
-          ? T(
-              ' Nos coordinamos directo con tu cronograma de montaje para dejar todo listo a tiempo.',
-              ' We coordinate directly with your setup schedule so everything is installed on time.'
-            )
-          : '';
-      return say(
-        T(
-          `Nuestro estudio está en Los Cabos y realizamos entrega e instalación directa en hoteles, villas y venues de **Los Cabos** y **La Paz**${ep ? ' (ideal para tu evento ' + ep + ')' : ''}.`,
-          `Our studio is based in Los Cabos, and we handle delivery and on-site installation across **Los Cabos** and **La Paz**${ep ? ' (great fit for your event ' + ep + ')' : ''}.`
-        ) + roleNote,
-        { needsAi: true }
-      );
-    }
-
-    // 6. Lead times & rush orders
-    if (/tiempo|anticip|urgente|rush|lead time|how long|deadline|plazo/.test(q)) {
-      return say(
-        T(
-          `Los tiempos dependen de las piezas, cantidades y acabados${ep ? ' de tu evento ' + ep : ''}; conviene escribirnos con anticipación, y también evaluamos pedidos urgentes según disponibilidad.`,
-          `Timelines depend on the pieces, quantities, and finishes${ep ? ' for your event ' + ep : ''}; reaching out early is ideal, and rush orders are reviewed subject to availability.`
-        )
-      );
-    }
-
-    // 7. Planners, organizers & mockup process
-    if (/planner|organizador|organizer|corporativo|corporate|mockup|proceso|process|aprobacion|approval|como trabajan|how do you work/.test(q) && !matched.length) {
-      if (ctx.roleType === 'planner') {
-        return say(
-          T(
-            'Con wedding planners trabajamos de forma ágil: alineamos paleta y piezas, enviamos **mockups digitales** para aprobación con tus novios y nos encargamos de la producción y el montaje en el venue.',
-            'With wedding planners we keep the workflow agile: we align on palette and pieces, share **digital mockups** for client approval, and handle production and on-site venue setup.'
-          )
-        );
-      }
-      if (ctx.roleType === 'organizer') {
-        return say(
-          T(
-            'Diseñamos señalética, menús y papelería personalizada para galas, cenas privadas y eventos corporativos, con **mockups digitales** previos y montaje en Los Cabos o La Paz.',
-            'We design custom signage, menus, and stationery for galas, private dinners, and corporate events, including **digital mockups** for approval and setup in Los Cabos or La Paz.'
-          )
-        );
-      }
-      return say(
-        T(
-          'Conversamos sobre la estética de tu evento, preparamos **mockups digitales** para tu aprobación antes de producir y dejamos todo instalado en el venue.',
-          'We align on your event aesthetic, share **digital mockups** for approval before production, and handle setup directly at the venue.'
-        )
-      );
-    }
-
-    // 8. Specific product inquiry (explicit or ordinal) -> vertical bullet list of options + pertinent photos
-    if (matched.length || (productChanged && activeSvc)) {
-      const s = matched[0] || activeSvc;
-      const mList = T(s.materialsListEs, s.materialsListEn);
-      ctx.lastOptions = mList.map((label) => {
-        const found = MATERIAL_MAP.find(([, rx]) => rx.test(norm(label)));
-        return { type: 'material', key: found ? found[0] : 'papel', label };
-      });
-      const photos = ctx.material ? selectPhotos(s, ctx.material) : [];
-      const addNote = ctx.prevProduct && ctx.prevProduct !== s.id
-        ? T('¡Claro, podemos coordinarlo con la pieza anterior! ', 'Of course, we can coordinate it with your previous piece! ')
-        : '';
-      return say(
-        addNote +
-          T(
-            `Para **${s.es.toLowerCase()}**${ctx.materialLabel ? ' en **' + ctx.materialLabel + '**' : ''} podemos trabajar estas opciones:\n\n${bullets(mList)}\n\n¿Qué acabado o estilo tienes en mente${ep ? ' para tu evento ' + ep : ''}?`,
-            `For **${s.en.toLowerCase()}**${ctx.materialLabel ? ' in **' + ctx.materialLabel + '**' : ''}, we offer these options:\n\n${bullets(mList)}\n\nWhich finish or style do you have in mind${ep ? ' for your event ' + ep : ''}?`
-          ),
-        { needsAi: Boolean(ctx.material || ctx.prevProduct), ...(photos.length ? { photos } : {}) }
-      );
-    }
-
-    // 9. General services inquiry -> vertical bullet list (one per line, NO buttons)
-    if (/servici|services|catalog|catalogo|products|piezas|que hacen|what do|stationery|papeleria|opciones|options/.test(q)) {
-      ctx.lastOptions = a.services.map((s) => ({ type: 'service', id: s.id, label: s[lang] }));
-      const svcBullets = bullets(a.services.map((s) => s[lang]));
-      return say(
-        T(
-          `Diseñamos piezas personalizadas para bodas y eventos:\n\n${svcBullets}\n\n¿Buscas alguna pieza en particular?`,
-          `We design custom pieces for weddings and events:\n\n${svcBullets}\n\nAre you looking for a particular piece?`
-        )
-      );
-    }
-
-    // 10. Human contact
-    if (/whatsapp|contact|correo|email|telefono|phone|hablar con|humano|asesor/.test(q)) {
-      return say(
-        T(
-          'Nuestro equipo te atiende personalmente por WhatsApp o en ventas@amoreatelierdesign.com.',
-          'Our team will gladly assist you personally on WhatsApp or at ventas@amoreatelierdesign.com.'
-        ),
-        { links: [links.whatsapp(), links.email()] }
-      );
-    }
-
-    // 11. Brief, warm greeting
-    if (/^(hola|hi|hello|buenas|hey|buenos dias|buenas tardes)[!. ]*$/.test(q)) {
-      return say(
-        T(
-          '¡Hola! Qué gusto saludarte. ¿Qué pieza o idea tienes en mente para tu evento?',
-          'Hi! Lovely to meet you. What piece or idea do you have in mind for your event?'
-        )
-      );
-    }
-
-    // 12. Shared event context without explicit product
-    if (ep || ctx.roleType) {
-      return say(
-        T(
-          `Tomé nota de tu evento${ep ? ' ' + ep : ''}. ¿Qué piezas te gustaría explorar primero?`,
-          `I’ve noted your event${ep ? ' ' + ep : ''}. Which pieces would you like to explore first?`
-        ),
-        { needsAi: true }
-      );
-    }
-
-    return null;
-  }
-
-  function handle(text, state) {
-    const ctx = ensureCtx(state);
-    state._prevProduct = ctx.product;
-    state._prevMaterial = ctx.material;
-    const q = norm(text);
-    captureContext(text, q, ctx, state.data);
-
-    if (/^(reiniciar|nuevo chat|new chat|reset)$/.test(q)) {
-      state.data = {};
-      state.await = null;
-      state.context = {};
-      return say(T('Conversación reiniciada. ¿En qué pieza te gustaría que trabajemos?', 'Conversation restarted. Which piece would you like to explore?'));
-    }
-
-    if (/^(cancelar solicitud|cancel request|cancelar)$/.test(q)) {
-      state.data = {};
-      state.await = null;
-      return say(T('Dejé el borrador en pausa. Si quieres revisar materiales o ideas de diseño, cuéntame.', 'I paused the quote draft. Let me know if you’d like to explore materials or design ideas.'));
-    }
-
-    if (state.await === 'confirm') {
-      if (/^(si|yes|confirmar|confirm|correcto)$/.test(q)) {
-        state.await = null;
-        return say(
-          T(
-            'Tu resumen quedó listo. Puedes enviarlo directo a nuestro equipo por WhatsApp o correo para preparar tu propuesta.',
-            'Your summary is ready. You can send it straight to our team on WhatsApp or email so we can prepare your proposal.'
-          ),
-          { copy: summary(state.data), links: [links.whatsapp(), links.email()] }
-        );
-      }
-      if (/^(no|editar|edit|cambiar)$/.test(q)) {
-        state.await = 'edit';
-        return say(
-          T(
-            '¿Qué dato te gustaría ajustar?\n\n• Perfil\n• Fecha\n• Venue\n• Invitados\n• Piezas\n• Estilo\n• Contacto',
-            'Which detail would you like to adjust?\n\n• Role\n• Date\n• Venue\n• Guests\n• Pieces\n• Style\n• Contact'
-          )
-        );
-      }
-      return say(T('¿Confirmamos este resumen o prefieres ajustar algún dato?', 'Should we confirm this summary or adjust any detail?'), { confirm: true });
-    }
-
-    if (state.await === 'edit') {
-      const m = {
-        fecha: 'date', date: 'date', venue: 'venue', invitados: 'guests', guests: 'guests',
-        piezas: 'services', pieces: 'services', estilo: 'style', style: 'style',
-        contacto: 'contact', contact: 'contact', perfil: 'role', role: 'role', soy: 'role', 'i am': 'role'
-      };
-      if (!m[q]) return say(T('Indícame qué dato deseas cambiar: fecha, venue, invitados, piezas, estilo o contacto.', 'Let me know which detail to change: date, venue, guests, pieces, style, or contact.'));
-      delete state.data[m[q]];
-      delete ctx[m[q]];
-      return next(state);
-    }
-
-    if (state.await && /^(servicios|services|ver ejemplos|view examples|materiales|materials)$/.test(q)) {
-      const f = facts(text, state, true);
-      if (f) return { ...f, text: f.text + '\n\n' + next(state).text };
-    }
-
-    if (state.await) {
-      if (state.await === 'guests' && !/\d|aproxim|no se|aun|todavia|not sure|unknown|pendiente|por definir|skip|omitir/.test(q)) {
-        return say(T('¿Tienes un número aproximado de invitados o aún está por definir?', 'Do you have a rough guest count, or is it still to be decided?'));
-      }
-      if (text.length > 180) return say(T('¿Podrías resumir ese dato brevemente para anotarlo?', 'Could you keep that detail brief so I can note it?'));
-      const val = /^(omitir|skip|no se|not sure|aun no se|no tengo|pending)$/.test(q) ? T('Por definir', 'To be decided') : text;
-      state.data[state.await] = val;
-      ctx[state.await] = val;
-      return next(state);
-    }
-
-    if (/\b(cotiz\w*|quote\w*|presupuest\w*|precio\w*|pricing|cost\w*|how much|cuanto cuesta|cuanto cobran|cuanto sale|tarifas?)\b/.test(q)) {
-      state.data = {};
-      const n = next(state);
-      const prodNote = ctx.product
-        ? (() => {
-            const sv = a.services.find((s) => s.id === ctx.product);
-            return sv ? (lang === 'en' ? ` for **${sv.en.toLowerCase()}**` : ` de **${sv.es.toLowerCase()}**`) : '';
-          })()
-        : '';
-      return say(
-        T(
-          `Cada propuesta${prodNote} se cotiza a medida según formato, material y cantidad. `,
-          `Every proposal${prodNote} is custom-quoted based on format, material, and quantity. `
-        ) + n.text
-      );
-    }
-
-    return (
-      facts(text, state, true) ||
-      say(
-        T(
-          'Puedo ayudarte con ideas de materiales, medidas, recomendaciones por estilo o preparar tu cotización. ¿Qué pieza tienes en mente?',
-          'I can help with material ideas, recommendations for your venue, or preparing a custom quote. Which piece do you have in mind?'
-        ),
-        { unknown: true, needsAi: true }
-      )
-    );
-  }
-
-  return { handle, facts, summary };
-};
     const swanSvg = '<svg class="aa-swan-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">'
       + '<path d="M40 16c0-4-3-7-6.8-7-3.3 0-5.7 2.4-5.7 5.6 0 3.7 3.4 5.9 5.5 10.6 1.8 4 .9 8.7-2.2 12.2-2.7 3-7.5 3.6-12.5 2.4-3-.7-5.8-2.3-7.5-4.3-.4 4.9 2.3 9.7 7.1 12.5 5.4 3.2 13.7 3.7 20.6 1.7 8.4-2.5 13.9-8.5 14.5-15.4.5-5.6-2.8-10.2-8.2-11.2-2.7-.5-4.8-2.7-4.8-7.1z" fill="currentColor"/>'
       + '<path d="M27.5 14.6l-3.2 1.1 2.7 1.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>'
@@ -1110,12 +562,12 @@
       + '</svg>';
     const resetIconSvg = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="1 4 1 10 7 10"></polyline><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path></svg>';
 
-    const piiRe = /\b(?:me llamo|mi nombre es|my name is|mi correo es|my email is|mi tel[eé]fono|mi celular|my phone|pasaporte|passport|tarjeta de cr[eé]dito|credit card)\b|[\w.+-]+@[\w.-]+\.[a-z]{2,}|(?:\+?\d[\d .()-]{7,}\d)/iu;
-    const sanitizeForHistory = (txt) => String(txt || '')
-      .replace(/[\w.+-]+@[\w.-]+\.[a-z]{2,}/gi, '[email]')
-      .replace(/\+?\d[\d .()-]{7,}\d/g, '[tel]')
-      .replace(/\*\*/g, '')
-      .slice(0, 900);
+    const officialRe = /ventas@amoreatelierdesign\.com|\+?52\s*624\s*355\s*2989|wa\.me\/526243552989/gi;
+    const isSensitive = (txt) => {
+      const cleaned = String(txt || '').replace(officialRe, '');
+      return /\b(?:tarjeta(?:\s+de\s+cr[eé]dito|\s+de\s+d[eé]bito)?|credit\s+card|debit\s+card|cvv|pasaporte|passport|curp|rfc|ssn|alerg(?:ia|ias|ic[oa]?)|allergy|allergies|medicaci[oó]n|medical|diagn[oó]stic[oa]?|mi\s+correo\s+es|my\s+email\s+is|mi\s+tel[eé]fono|mi\s+celular|my\s+phone)\b|[\w.+-]+@[\w.-]+\.[a-z]{2,}|(?:\+?\d[\d .()-]{7,}\d)/iu.test(cleaned);
+    };
+    const sanitizeForHistory = (txt) => String(txt || '').replace(/\*\*/g, '').slice(0, 1200);
 
     // Normalize inline bullet separators if model ever emits "• a • b" on a single line
     const normalizeVerticalLists = (raw) => {
@@ -1208,7 +660,6 @@
 
     let chat = loadSession() || {
       open: false,
-      engineState: { data: {}, await: null, context: {} },
       history: [],
       messages: [{ role: 'bot', text: defaultGreeting(lang) }]
     };
@@ -1387,8 +838,8 @@
       const recordTurn = (uText, bText) => {
         const uClean = sanitizeForHistory(uText);
         const bClean = sanitizeForHistory(bText);
-        if (!piiRe.test(uClean) && !piiRe.test(bClean)) {
-          chat.history = [...(chat.history || []).slice(-4), { role: 'user', text: uClean }, { role: 'assistant', text: bClean }];
+        if (!isSensitive(uClean)) {
+          chat.history = [...(chat.history || []).slice(-18), { role: 'user', text: uClean }, { role: 'assistant', text: bClean }];
         }
       };
 
@@ -1403,58 +854,59 @@
         renderMessages(true);
 
         const started = Date.now();
-        if (!chat.engineState) chat.engineState = { data: {}, await: null, context: {} };
-        const det = createAmoreEngine(AMORE_DATA, curLang).handle(text, chat.engineState);
-        let reply = det;
+        const directLinks = [
+          { label: 'WhatsApp', url: waHref(curLang === 'en' ? 'Hello, Amore Atelier. I would like information for my event.' : 'Hola, Amore Atelier. Me gustaría solicitar información para mi evento.') },
+          { label: curLang === 'en' ? 'Email' : 'Correo', url: 'mailto:ventas@amoreatelierdesign.com' }
+        ];
+        const privacyReply = () => ({
+          text: curLang === 'en'
+            ? 'Feel free to share your name, event date, and venue details; for your security, please avoid sharing personal emails, phone numbers, payment cards, or IDs here. You can reach our team directly below.'
+            : 'Puedes compartirnos tu nombre, fecha y detalles de tu evento; por seguridad, evita enviar correos personales, teléfonos, tarjetas o documentos oficiales por aquí. Puedes contactar a nuestro equipo directamente abajo.',
+          links: directLinks
+        });
+        const errorReply = () => ({
+          text: curLang === 'en'
+            ? 'I had a brief issue processing your message. Could you try again in a moment, or reach us directly by WhatsApp or email?'
+            : 'Tuve un inconveniente momentáneo para procesar tu mensaje. ¿Podrías intentar de nuevo en un momento o escribirnos por WhatsApp o correo?',
+          links: directLinks
+        });
 
-        const shouldCallAi = Boolean(CHAT_API) && (window.location.origin === 'https://amoreatelierdesign.com' || Boolean(window.AA_CHAT_API))
-          && !chat.engineState.await
-          && !det.confirm
-          && !det.copy
-          && (det.unknown || det.needsAi)
-          && !piiRe.test(text);
-
-        if (shouldCallAi) {
+        let reply = null;
+        let skipHistory = false;
+        if (isSensitive(text)) {
+          reply = privacyReply();
+          skipHistory = true;
+        } else {
           try {
-            const safeCtx = {};
-            const c0 = chat.engineState.context || {};
-            for (const k of ['product', 'material', 'color', 'setting', 'roleType', 'guests', 'venue', 'date']) {
-              const outKey = k === 'roleType' ? 'role' : k;
-              if (c0[k] && !piiRe.test(String(c0[k]))) safeCtx[outKey] = String(c0[k]).slice(0, 50);
-            }
-            const cleanHist = (chat.history || []).filter((m) => !piiRe.test(m.text)).slice(-6);
+            const cleanHist = (chat.history || [])
+              .filter((m) => m && (m.role === 'assistant' || !isSensitive(m.text)))
+              .slice(-20);
             const res = await fetch(CHAT_API, {
               method: 'POST',
               headers: { 'content-type': 'application/json' },
-              body: JSON.stringify({ locale: curLang, message: text, history: cleanHist, context: safeCtx })
+              body: JSON.stringify({ locale: curLang, message: text, history: cleanHist, channel: 'web' })
             });
             if (res.ok) {
               const data = await res.json();
               if (data && typeof data.text === 'string' && data.text.trim()) {
-                reply = {
-                  text: data.text.trim(),
-                  ...(det.photos ? { photos: det.photos } : {}),
-                  ...(det.links ? { links: det.links } : {})
-                };
+                reply = { text: data.text.trim() };
               }
+            } else if (res.status === 400) {
+              reply = privacyReply();
+              skipHistory = true;
+            } else {
+              console.error('[amore-web-chat-error]', 'HTTP_' + res.status);
             }
-          } catch {}
+          } catch (err) {
+            console.error('[amore-web-chat-error]', err && err.message ? err.message : 'NETWORK_ERROR');
+          }
+          if (!reply) {
+            reply = errorReply();
+            skipHistory = true;
+          }
         }
 
-        if (reply.copy) {
-          const plainCopy = String(reply.copy).replace(/\*\*/g, '');
-          const waSum = waHref((curLang === 'en' ? 'Hello, Amore Atelier. 🤍\n\n' : 'Hola, Amore Atelier. 🤍\n\n') + plainCopy);
-          const mailSum = 'mailto:ventas@amoreatelierdesign.com?subject=' + encodeURIComponent(curLang === 'en' ? 'Quote — Amore Atelier' : 'Cotización — Amore Atelier') + '&body=' + encodeURIComponent(plainCopy);
-          reply = {
-            ...reply,
-            links: [
-              { label: curLang === 'en' ? 'Send on WhatsApp' : 'Enviar por WhatsApp', url: waSum },
-              { label: curLang === 'en' ? 'Send by email' : 'Enviar por correo', url: mailSum }
-            ]
-          };
-        }
-
-        recordTurn(text, reply.text);
+        if (!skipHistory) recordTurn(text, reply.text);
 
         const elapsed = Date.now() - started;
         if (elapsed < MIN_TYPING_MS) {
@@ -1478,7 +930,6 @@
         const curLang = window.AA_SITE_LANG === 'en' ? 'en' : 'es';
         chat = {
           open: true,
-          engineState: { data: {}, await: null, context: {} },
           history: [],
           messages: [{ role: 'bot', text: defaultGreeting(curLang) }]
         };
