@@ -906,7 +906,12 @@
           }
         }
 
-        if (!skipHistory) recordTurn(text, reply.text);
+        if (!skipHistory) {
+          const histBotText = Array.isArray(reply.photos) && reply.photos.length
+            ? reply.text + '\n[photos: ' + reply.photos.map((ph) => ph.url).join(', ') + ']'
+            : reply.text;
+          recordTurn(text, histBotText);
+        }
 
         const elapsed = Date.now() - started;
         if (elapsed < MIN_TYPING_MS) {
