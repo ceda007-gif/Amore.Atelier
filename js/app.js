@@ -908,7 +908,7 @@
 
         if (!skipHistory) {
           const histBotText = Array.isArray(reply.photos) && reply.photos.length
-            ? reply.text + '\n[photos: ' + reply.photos.map((ph) => ph.url).join(', ') + ']'
+            ? '[photos: ' + reply.photos.map((ph) => ph.url).join(', ') + ']\n' + reply.text
             : reply.text;
           recordTurn(text, histBotText);
         }
