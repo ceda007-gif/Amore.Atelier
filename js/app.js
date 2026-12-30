@@ -564,7 +564,7 @@
 
     const officialRe = /ventas@amoreatelierdesign\.com|\+?52\s*624\s*355\s*2989|wa\.me\/526243552989/gi;
     const isSensitive = (txt) => {
-      const cleaned = String(txt || '').replace(officialRe, '');
+      const cleaned = String(txt || '').replace(officialRe, '').replace(/\b\d{1,4}[\/.-]\d{1,2}[\/.-]\d{1,4}\b/g, ' ');
       return /\b(?:tarjeta(?:\s+de\s+cr[eé]dito|\s+de\s+d[eé]bito)?|credit\s+card|debit\s+card|cvv|pasaporte|passport|curp|rfc|ssn|alerg(?:ia|ias|ic[oa]?)|allergy|allergies|medicaci[oó]n|medical|diagn[oó]stic[oa]?|mi\s+correo\s+es|my\s+email\s+is|mi\s+tel[eé]fono|mi\s+celular|my\s+phone)\b|[\w.+-]+@[\w.-]+\.[a-z]{2,}|(?:\+?\d[\d .()-]{7,}\d)/iu.test(cleaned);
     };
     const sanitizeForHistory = (txt) => String(txt || '').replace(/\*\*/g, '').slice(0, 1200);
@@ -889,7 +889,7 @@
             if (res.ok) {
               const data = await res.json();
               if (data && typeof data.text === 'string' && data.text.trim()) {
-                reply = { text: data.text.trim() };
+                reply = { text: data.text.trim(), ...(Array.isArray(data.photos) && data.photos.length ? { photos: data.photos.slice(0, 2) } : {}) };
               }
             } else if (res.status === 400) {
               reply = privacyReply();
