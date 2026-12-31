@@ -839,7 +839,7 @@
         const uClean = sanitizeForHistory(uText);
         const bClean = sanitizeForHistory(bText);
         if (!isSensitive(uClean)) {
-          chat.history = [...(chat.history || []).slice(-18), { role: 'user', text: uClean }, { role: 'assistant', text: bClean }];
+          chat.history = [...(chat.history || []).slice(-18), { role: 'user', text: uClean }, { role: 'assistant', text: bClean }].slice(-20);
         }
       };
 
