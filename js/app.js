@@ -907,9 +907,10 @@
         }
 
         if (!skipHistory) {
-          const histBotText = Array.isArray(reply.photos) && reply.photos.length
-            ? '[photos: ' + reply.photos.map((ph) => ph.url).join(', ') + ']\n' + reply.text
-            : reply.text;
+          const markers = [];
+          if (Array.isArray(reply.photos) && reply.photos.length) markers.push('[photos: ' + reply.photos.map((ph) => ph.url).join(', ') + ']');
+          if (Array.isArray(reply.links) && reply.links.some((lk) => lk && lk.url && (lk.url.indexOf('?text=') !== -1 || lk.url.indexOf('subject=') !== -1))) markers.push('[handoff_sent]');
+          const histBotText = markers.length ? markers.join(' ') + '\n' + reply.text : reply.text;
           recordTurn(text, histBotText);
         }
 
