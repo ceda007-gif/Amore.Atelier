@@ -563,11 +563,23 @@
     const resetIconSvg = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="1 4 1 10 7 10"></polyline><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path></svg>';
 
     const officialRe = /ventas@amoreatelierdesign\.com|\+?52\s*624\s*355\s*2989|wa\.me\/526243552989/gi;
+    const dateMaskRe = /\b\d{1,4}[\/.-]\d{1,2}[\/.-]\d{1,4}\b/g;
     const isSensitive = (txt) => {
-      const cleaned = String(txt || '').replace(officialRe, '').replace(/\b\d{1,4}[\/.-]\d{1,2}[\/.-]\d{1,4}\b/g, ' ');
-      return /\b(?:tarjeta(?:\s+de\s+cr[eé]dito|\s+de\s+d[eé]bito)?|credit\s+card|debit\s+card|cvv|pasaporte|passport|curp|rfc|ssn|alerg(?:ia|ias|ic[oa]?)|allergy|allergies|medicaci[oó]n|medical|diagn[oó]stic[oa]?|mi\s+correo\s+es|my\s+email\s+is|mi\s+tel[eé]fono|mi\s+celular|my\s+phone)\b|[\w.+-]+@[\w.-]+\.[a-z]{2,}|(?:\+?\d[\d .()-]{7,}\d)/iu.test(cleaned);
+      const cleaned = String(txt || '').replace(officialRe, '').replace(dateMaskRe, ' ');
+      return /\b(?:tarjeta(?:\s+de\s+(?:cr[eé]dito|d[eé]bito|banco))?|credit\s+card|debit\s+card|cvv|cvc|clabe|contrase[nñ]a|password|clave\s+de\s+acceso|nip|pin\s+de|pasaporte|passport|curp|rfc|ssn|ine|nss|alerg(?:ia|ias|ic[oa]?)|allergy|allergies|medicaci[oó]n|medical|diagn[oó]stic[oa]?)\b|(?:\d[ -]*){13,19}/iu.test(cleaned);
     };
-    const sanitizeForHistory = (txt) => String(txt || '').replace(/\*\*/g, '').slice(0, 1200);
+    const maskContactPii = (txt, lang) => {
+      const tokens = [];
+      const keep = (m) => { const i = tokens.length; tokens.push(m); return '__KEEP_' + i + '__'; };
+      let out = String(txt || '')
+        .replace(officialRe, keep)
+        .replace(dateMaskRe, keep)
+        .replace(/[\w.+-]+@[\w.-]+\.[a-z]{2,}/gi, lang === 'en' ? '[email provided]' : '[correo proporcionado]')
+        .replace(/(?:\+?\d[\d .()-]{6,}\d)/g, lang === 'en' ? '[phone provided]' : '[teléfono proporcionado]');
+      tokens.forEach((v, i) => { out = out.replace('__KEEP_' + i + '__', v); });
+      return out;
+    };
+    const sanitizeForHistory = (txt, lang) => maskContactPii(txt, lang).replace(/\*\*/g, '').slice(0, 1200);
 
     // Normalize inline bullet separators if model ever emits "• a • b" on a single line
     const normalizeVerticalLists = (raw) => {
@@ -836,8 +848,9 @@
       };
 
       const recordTurn = (uText, bText) => {
-        const uClean = sanitizeForHistory(uText);
-        const bClean = sanitizeForHistory(bText);
+        const langNow = window.AA_SITE_LANG === 'en' ? 'en' : 'es';
+        const uClean = sanitizeForHistory(uText, langNow);
+        const bClean = String(bText || '').replace(/\*\*/g, '').slice(0, 1200);
         if (!isSensitive(uClean)) {
           chat.history = [...(chat.history || []).slice(-18), { role: 'user', text: uClean }, { role: 'assistant', text: bClean }].slice(-20);
         }
@@ -860,8 +873,8 @@
         ];
         const privacyReply = () => ({
           text: curLang === 'en'
-            ? 'Feel free to share your name, event date, and venue details; for your security, please avoid sharing personal emails, phone numbers, payment cards, or IDs here. You can reach our team directly below.'
-            : 'Puedes compartirnos tu nombre, fecha y detalles de tu evento; por seguridad, evita enviar correos personales, teléfonos, tarjetas o documentos oficiales por aquí. Puedes contactar a nuestro equipo directamente abajo.',
+            ? 'Feel free to share your event details and preferred contact method; for your security, avoid sharing payment cards, passwords, official IDs, or medical details here. You can reach our team directly below.'
+            : 'Puedes compartirnos los detalles de tu evento y medio de contacto; por seguridad, evita enviar tarjetas bancarias, contraseñas, documentos oficiales o datos médicos por aquí. Puedes contactar a nuestro equipo directamente abajo.',
           links: directLinks
         });
         const errorReply = () => ({
@@ -884,7 +897,7 @@
             const res = await fetch(CHAT_API, {
               method: 'POST',
               headers: { 'content-type': 'application/json' },
-              body: JSON.stringify({ locale: curLang, message: text, history: cleanHist, channel: 'web' })
+              body: JSON.stringify({ locale: curLang, message: maskContactPii(text, curLang), history: cleanHist.map((m) => m.role === 'user' ? { role: 'user', text: maskContactPii(m.text, curLang) } : m), channel: 'web' })
             });
             if (res.ok) {
               const data = await res.json();
