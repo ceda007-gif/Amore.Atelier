@@ -889,7 +889,7 @@
             if (res.ok) {
               const data = await res.json();
               if (data && typeof data.text === 'string' && data.text.trim()) {
-                reply = { text: data.text.trim(), ...(Array.isArray(data.photos) && data.photos.length ? { photos: data.photos.slice(0, 2) } : {}) };
+                reply = { text: data.text.trim(), ...(Array.isArray(data.photos) && data.photos.length ? { photos: data.photos.slice(0, 2) } : {}), ...(Array.isArray(data.links) && data.links.length ? { links: data.links.slice(0, 2) } : {}) };
               }
             } else if (res.status === 400) {
               reply = privacyReply();
